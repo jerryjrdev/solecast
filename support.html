@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support | SoleCast: 3D Foot Scanner</title>
+<meta name="description" content="Help for SoleCast: supported devices, scanning tips for each protocol, labs and file formats, backups and restore, subscriptions, and the Privacy &amp; HIPAA FAQ.">
+<link rel="canonical" href="https://jerryjrdev.github.io/solecast/support">
+<meta name="theme-color" content="#F2F4F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D1315" media="(prefers-color-scheme: dark)">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoleCast">
+<meta property="og:title" content="SoleCast support">
+<meta property="og:description" content="Devices, scanning tips, labs and file formats, backups, subscriptions and the Privacy &amp; HIPAA FAQ.">
+<meta property="og:url" content="https://jerryjrdev.github.io/solecast/support">
+<meta property="og:image" content="https://jerryjrdev.github.io/solecast/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/solecast/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/solecast/apple-touch-icon.png">
+<link rel="stylesheet" href="/solecast/styles.css">
+</head>
+<body>
+<!--@SPRITE--><svg class="visually-hidden" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></g></symbol><symbol id="i-check-circle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.8 2.8 5.4-5.5"/></g></symbol><symbol id="i-warn" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.6 21.3 20H2.7z"/><path d="M12 10v4.3"/><circle cx="12" cy="17.2" r=".6"/></g></symbol><symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r=".6"/></g></symbol><symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></g></symbol><symbol id="i-device" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6"/><path d="M10.5 5.2h3"/></g></symbol><symbol id="i-drive" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="10" rx="2.2"/><circle cx="7" cy="12" r=".6"/><path d="M11 12h6"/></g></symbol><symbol id="i-user-x" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="3.6"/><path d="M3.5 20c.8-3.6 3.3-5.6 6.5-5.6 1.2 0 2.3.3 3.2.8"/><path d="M16 15.5l4.5 4.5M20.5 15.5 16 20"/></g></symbol><symbol id="i-send" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.2 13.8"/><path d="M21 3l-6.6 18-4.2-7.2L3 9.6z"/></g></symbol><symbol id="i-key" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15.5" r="4"/><path d="M11 12.5 20 3.5M17 6.5l2.5 2.5M14.5 9l2 2"/></g></symbol><symbol id="i-no-track" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M5.7 5.7l12.6 12.6"/></g></symbol><symbol id="i-pencil" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1-4.2L16 4.8l3.2 3.2L8.2 19z"/></g></symbol><symbol id="i-share" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11M8 7.3l4-3.8 4 3.8"/><path d="M6 11.5v7.5a1.8 1.8 0 0 0 1.8 1.8h8.4A1.8 1.8 0 0 0 18 19v-7.5"/></g></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></symbol><symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.8 7l8.2 6 8.2-6"/></g></symbol><symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5.2c0 4.4-3 8.2-7 9.8-4-1.6-7-5.4-7-9.8V6z"/><path d="M9 12l2.2 2.2L15.2 10"/></g></symbol><symbol id="i-eye-off" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12s3.3-6 9-6 9 6 9 6-3.3 6-9 6-9-6-9-6z"/><circle cx="12" cy="12" r="2.6"/><path d="M4 4l16 16"/></g></symbol><symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3h7.5l4.5 4.5V21h-12z"/><path d="M14 3v4.5h4.5M9 13h6M9 16.5h6"/></g></symbol></svg><!--/@SPRITE-->
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/solecast/" aria-label="SoleCast home"><img src="/solecast/favicon.svg" width="30" height="30" alt="">SoleCast</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/solecast/#how">How it works</a></li>
+        <li><a href="/solecast/privacy">Privacy</a></li>
+        <li><a href="/solecast/#pricing">Pricing</a></li>
+        <li><a href="/solecast/support" aria-current="page">Support</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="doc">
+  <div class="wrap">
+    <div class="doc-head">
+      <h1>Support</h1>
+      <p class="lead">Answers for clinics, labs and shoemakers using SoleCast. If you can't find what you need, write to us.</p>
+      <div class="contact-card">
+        <strong>Email <a href="mailto:support@qidient.com?subject=SoleCast%20support">support@qidient.com</a></strong>
+        <span class="muted small">In the app, <strong>Settings › Contact support</strong> fills in your app version, device model and iOS version for you. Please don't include patient names or other patient information.</span>
+      </div>
+    </div>
+
+    <div class="doc-layout">
+      <nav class="toc" aria-labelledby="toc-title">
+        <h2 id="toc-title">On this page</h2>
+        <ol>
+          <li><a href="#start">Getting started</a></li>
+          <li><a href="#devices">Device support</a></li>
+          <li><a href="#scanning">Scanning tips</a></li>
+          <li><a href="#quality">Quality score</a></li>
+          <li><a href="#labs">Labs and orders</a></li>
+          <li><a href="#formats">File formats</a></li>
+          <li><a href="#backups">Backups and restore</a></li>
+          <li><a href="#subscriptions">Subscriptions</a></li>
+          <li><a href="#hipaa">Privacy &amp; HIPAA FAQ</a></li>
+          <li><a href="#troubleshooting">Troubleshooting</a></li>
+          <li><a href="#intended-use">Accuracy and intended use</a></li>
+        </ol>
+      </nav>
+
+      <div class="prose">
+        <section id="start" aria-labelledby="start-title">
+          <h2 id="start-title">Getting started</h2>
+          <ol>
+            <li><strong>Setup questions.</strong> A short setup asks about your role, practice and labs, and sets your default protocol. It also checks whether your device can scan, before any price is shown.</li>
+            <li><strong>SoleCast Pro.</strong> A subscription is needed to use the app. Both plans start with a 7-day free trial for eligible new subscribers.</li>
+            <li><strong>Sample patient.</strong> Open the sample patient on Home to try the 3D viewer, the quality score, the dimensions and the order flow. Its scans are synthetic (generated geometry), not a real patient, and its order sheets are marked as samples.</li>
+            <li><strong>Add your labs.</strong> Settings › Labs, or from the order builder. Save each lab's order email, upload portal, preferred format (STL or OBJ) and file naming once.</li>
+            <li><strong>First real scan.</strong> Tap <strong>New Scan</strong>, choose or create a patient (a patient code such as initials or a chart number is enough), then pick the protocol, sides and who's holding the device.</li>
+          </ol>
+        </section>
+
+        <section id="devices" aria-labelledby="devices-title">
+          <h2 id="devices-title">Device support</h2>
+          <p>SoleCast scans with the front <strong>TrueDepth camera</strong>, the camera used for Face ID.</p>
+          <ul>
+            <li><strong>iPhone with Face ID:</strong> iPhone XS, XS Max, XR or later, on iOS 18 or later.</li>
+            <li><strong>iPad Pro with Face ID:</strong> 11-inch (all generations), 12.9-inch (3rd generation or later) and 13-inch, on iOS 18 or later.</li>
+            <li><strong>Can't scan:</strong> iPhone SE and iPads with Touch ID.</li>
+          </ul>
+          <p>On a device that can't scan you can still open the sample patient, records restored from a SoleCast backup, order sheets and orders, labs, settings and backups. Your subscription works on every device signed in with the same Apple Account.</p>
+          <p><strong>iPhone or iPad Pro?</strong> On iPhone the screen faces the foot while you scan, so voice cues and haptics guide you. On iPad Pro a helper can hold the device and watch the screen while you position the foot; iPad has no haptics, so SoleCast plays tones instead.</p>
+        </section>
+
+        <section id="scanning" aria-labelledby="scanning-title">
+          <h2 id="scanning-title">Scanning tips</h2>
+          <h3>For every protocol</h3>
+          <ul>
+            <li><strong>Distance:</strong> hold the device 20–45 cm from the foot, screen facing it. Scanning starts on its own when the foot is in range and centred for about a second. You can also tap <strong>Start now</strong>.</li>
+            <li><strong>Move slowly.</strong> Follow the voice cues: closer, farther, raise, lower, aim, slow down, try a new angle. Scanning stops when coverage reaches the protocol's target, or after 2 minutes.</li>
+            <li><strong>Keep the foot still.</strong> If the foot moves, SoleCast says “Foot moved. Keep it still.” and the quality score reflects it.</li>
+            <li><strong>Sock off</strong>, clean and dry skin, <strong>even light</strong> and no direct sun on the foot.</li>
+            <li><strong>Plain background</strong> or a contrasting mat helps SoleCast separate the foot from everything else.</li>
+            <li><strong>Voice cues play even when the ring switch is silent.</strong> Turn them off on the capture screen or in Settings › Capture. In helper mode, voice starts muted and the helper reads the large on-screen cues.</li>
+            <li>Foot positioning during capture is the clinician's responsibility. SoleCast records the shape in the position you hold.</li>
+          </ul>
+          <h3>Non-weight-bearing plantar (crop 60 mm)</h3>
+          <ul>
+            <li>Patient prone or supine, foot relaxed past the end of the table.</li>
+            <li>Hold the foot in the position you choose, with a plain background such as a dark drape behind it.</li>
+            <li>Sweep across the sole, then the medial and lateral sides and the heel.</li>
+          </ul>
+          <h3>Seated semi-weight-bearing (crop 80 mm)</h3>
+          <ul>
+            <li>Patient seated, knee at about 90°, foot resting on a plain, contrasting mat. SoleCast removes the mat from the model.</li>
+            <li>Trousers rolled above the ankle.</li>
+            <li>Orbit about 180° around the front and both sides, at foot level.</li>
+          </ul>
+          <h3>Full foot + ankle (crop 100 mm)</h3>
+          <ul>
+            <li>Patient seated or standing, as your practice prefers, foot on the mat. Trousers rolled above mid-calf.</li>
+            <li>Orbit about 270°, including the heel and the ankle.</li>
+          </ul>
+          <p>On review, you can move the crop plane between 40 and 100 mm above the lowest point of the sole. For your first three real scans, send them alongside your usual cast or confirm them with your lab.</p>
+        </section>
+
+        <section id="quality" aria-labelledby="quality-title">
+          <h2 id="quality-title">Quality score</h2>
+          <p>Every scan gets a 0–100 score from plantar coverage, gaps in the surface, a foot-length check (150–340 mm), tracking losses and the number of depth frames. Each reason that needs attention comes with a hint.</p>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th scope="col">Score</th><th scope="col">Band</th><th scope="col">What happens</th></tr></thead>
+              <tbody>
+                <tr><td class="mono">80–100</td><td>Good</td><td>Ready to send.</td></tr>
+                <tr><td class="mono">60–79</td><td>Warning</td><td>Can be sent. SoleCast asks you to confirm, and the score and reasons print on the order sheet.</td></tr>
+                <tr><td class="mono">0–59</td><td>Retake</td><td>Can't be sent. Retake, or save the scan without sending it.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Common fixes: sweep slowly across the whole sole and then the sides (low coverage); go back over the area with a gap, slowly (gaps); keep the whole foot in view 20–45 cm away (foot length outside 150–340 mm); move more slowly and keep the foot still (tracking lost).</p>
+        </section>
+
+        <section id="labs" aria-labelledby="labs-title">
+          <h2 id="labs-title">Labs and orders</h2>
+          <p>SoleCast works with any lab that accepts digital scan files. Nothing is sent through us: you send each order through your own channels.</p>
+          <ol>
+            <li><strong>Order builder:</strong> choose the lab, the left and right scans, the format (STL or OBJ) and add Rx notes (device type, posting, top cover, length and anything else). Your clinic and clinician name print in the order sheet header.</li>
+            <li><strong>Generate package:</strong> SoleCast writes one ZIP with the mesh files, <code>order.pdf</code> and <code>measurements.json</code>. The order status becomes Exported.</li>
+            <li><strong>Share package:</strong> send it with Mail, save it to Files, AirDrop it, or open your lab's portal. For a portal, save the package to Files first, then upload it there.</li>
+            <li><strong>Mark as sent:</strong> choose how it went (Mail, Files, AirDrop, Lab portal or Other). The status becomes Sent.</li>
+          </ol>
+          <p><strong>Patient name.</strong> The name prints on the order sheet only when <em>Include patient name</em> is on for that order. File names, mail subjects and <code>measurements.json</code> always use the patient code. Date of birth and notes are never included.</p>
+          <p><strong>Is my lab supported?</strong> If your lab accepts STL or OBJ scans by email, upload portal or file transfer, yes. Ask which format and file naming it prefers and save them in the lab's profile, and check your first scans with the lab.</p>
+        </section>
+
+        <section id="formats" aria-labelledby="formats-title">
+          <h2 id="formats-title">File formats</h2>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th scope="col">File</th><th scope="col">Details</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">STL</th><td>Binary STL, millimetres, per-face normals. One file per foot.</td></tr>
+                <tr><th scope="row">OBJ</th><td>Wavefront OBJ, millimetres. One file per foot.</td></tr>
+                <tr><th scope="row"><code>order.pdf</code></th><td>One-page order sheet (US Letter in the US, A4 elsewhere; long Rx notes continue on page 2): clinic header, order number, patient code, lab, protocol and version, crop height, device model, capture mode, capture dates, a left/right table with file names, quality and dimensions, your Rx notes and the file conventions.</td></tr>
+                <tr><th scope="row"><code>measurements.json</code></th><td>UTF-8 JSON with <code>schemaVersion</code>, order reference, patient code, lab name, units, coordinate frame, protocol, device, and for each foot the file name, format, capture date, crop height, foot length, ball width, heel width (one decimal, mm), quality score, band and failing reasons, and triangle count.</td></tr>
+                <tr><th scope="row">ZIP</th><td>Named <code>{code}_{date}_{lab}.zip</code>, for example <code>AB1234_20261120_AcmeOrthoticLab.zip</code>.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>Coordinate frame:</strong> origin at the lowest point of the heel, +X toward the toes, +Z up. Units are millimetres.</p>
+          <p><strong>File naming:</strong> the default mesh name is <code>{code}_{side}_{date}</code>, for example <code>AB1234_L_20261120.stl</code>. Change it in Settings › File naming or per lab with the tokens <code>{code}</code>, <code>{side}</code>, <code>{date}</code>, <code>{protocol}</code> and <code>{lab}</code>. The pattern must include <code>{side}</code> so left and right files get different names.</p>
+          <p><strong>What the mesh contains:</strong> the foot surface after background and support-surface removal, cropped at the protocol height, aligned heel to toe and simplified. Exported files are input for your lab's CAD. They are not finished device designs.</p>
+        </section>
+
+        <section id="backups" aria-labelledby="backups-title">
+          <h2 id="backups-title">Backups and restore</h2>
+          <p>SoleCast keeps records only on the device and excludes them from iCloud Backup, so make your own encrypted backups. SoleCast reminds you every 30 days.</p>
+          <h3>Create a backup</h3>
+          <ol>
+            <li>Settings › Backup &amp; restore › <strong>Create backup</strong>.</li>
+            <li>Choose a passphrase of at least 12 characters. Four or more unrelated words work well. A password manager can generate and save it.</li>
+            <li>Save the <code>.solecast</code> file with the share sheet: Files, AirDrop or wherever your practice keeps sensitive files.</li>
+          </ol>
+          <p>Keep the file and the passphrase in separate safe places. <strong>We can't recover a forgotten passphrase</strong>, and without it the backup can't be opened.</p>
+          <h3>Restore, or move to a new device</h3>
+          <ol>
+            <li>Install SoleCast on the new device and start or restore your subscription with the same Apple Account.</li>
+            <li>Open the <code>.solecast</code> file (for example from Files or AirDrop), or go to Settings › Backup &amp; restore › <strong>Restore from backup</strong>.</li>
+            <li>Enter the passphrase, check the preview (patients, scans, orders, labs), and confirm.</li>
+          </ol>
+          <p>A restore <strong>replaces</strong> all SoleCast data on that device; it doesn't merge. If the device already holds records, SoleCast offers to back them up first. A backup made with a newer version of SoleCast needs the app to be updated first.</p>
+          <p><strong>Without a subscription:</strong> if your subscription has ended and records are still on the device, the paywall's <strong>Back up or delete your data</strong> option lets you create a backup or delete everything.</p>
+        </section>
+
+        <section id="subscriptions" aria-labelledby="subscriptions-title">
+          <h2 id="subscriptions-title">Subscriptions</h2>
+          <p><strong>SoleCast Pro</strong> is $13.99 per week or $129.99 per year in the US, each with a 7-day free trial for eligible new subscribers. Prices may differ in other countries and are shown in the app before you subscribe.</p>
+          <ul>
+            <li><strong>Manage or cancel:</strong> in iOS Settings › your name › Subscriptions › SoleCast, or in SoleCast › Settings › SoleCast Pro › Manage subscription. Cancel at least 24 hours before the end of the trial or the current period to avoid the next charge. You keep access until the period ends.</li>
+            <li><strong>Restore purchases:</strong> on the paywall or in Settings › Restore purchases, signed in with the Apple Account you subscribed with.</li>
+            <li><strong>Several devices:</strong> your subscription works on every iPhone and iPad signed in with the same Apple Account. Records don't sync between devices; use a backup file to move them.</li>
+            <li><strong>Ask to Buy:</strong> if a purchase is waiting for approval, SoleCast unlocks automatically once it's approved.</li>
+            <li><strong>Refunds</strong> are handled by Apple at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</li>
+            <li><strong>Billing problems:</strong> update your payment method in your Apple Account. SoleCast shows the status in Settings › SoleCast Pro.</li>
+          </ul>
+        </section>
+
+        <section id="hipaa" aria-labelledby="hipaa-title">
+          <h2 id="hipaa-title">Privacy &amp; HIPAA FAQ</h2>
+          <div class="faq">
+            <details open>
+              <summary>Where is patient data stored?</summary>
+              <div class="answer"><p>Only on your device, in SoleCast's private storage. It's encrypted by iOS Data Protection and excluded from iCloud Backup. There's no SoleCast account, server or cloud sync.</p></div>
+            </details>
+            <details open>
+              <summary>Do you ever receive patient information?</summary>
+              <div class="answer"><p>No. SoleCast never sends patient records, scans or orders to us. An order leaves the device only when you share it through Mail, Files, AirDrop or your lab's portal.</p></div>
+            </details>
+            <details open>
+              <summary>Is SoleCast HIPAA compliant?</summary>
+              <div class="answer"><p>HIPAA compliance depends on your practice's policies and safeguards, not on a single app. SoleCast is built to support them: data stays on the device, the app lock uses Face ID or your passcode, content is hidden in the app switcher, and backups are encrypted with your passphrase.</p></div>
+            </details>
+            <details open>
+              <summary>Will you sign a business associate agreement (BAA)?</summary>
+              <div class="answer"><p>We don't create, receive, store or transmit patient information, so we don't act as your business associate for data in SoleCast. Your agreements with your email provider, storage provider and labs still cover how you send orders.</p></div>
+            </details>
+            <details open>
+              <summary>How should I send orders securely?</summary>
+              <div class="answer"><p>Use the channels your practice approves for patient information, such as encrypted email, your lab's secure upload portal, or AirDrop between devices you control. Turn off <em>Include patient name</em> when your lab only needs the patient code.</p></div>
+            </details>
+            <details open>
+              <summary>What happens if I lose this device?</summary>
+              <div class="answer"><p>Records exist only on this device, protected by its passcode and the app lock. Back up regularly: Settings › Backup &amp; restore creates an encrypted file you can restore on a new device. We can't recover data or passphrases.</p></div>
+            </details>
+            <details open>
+              <summary>Does SoleCast collect analytics?</summary>
+              <div class="answer"><p>No. There's no analytics or advertising SDK and no tracking. A few usage counts, such as how many orders you've marked as sent, stay on this device to run features like the rating prompt. Apple handles purchases.</p></div>
+            </details>
+            <details open>
+              <summary>How do I delete everything?</summary>
+              <div class="answer"><p>Settings › Delete all data removes every patient, scan, order, lab and setting from this device. Delete any backup files you saved elsewhere separately. Your subscription is managed by Apple and isn't affected.</p></div>
+            </details>
+          </div>
+          <p class="fine">This FAQ isn't legal advice. Ask your compliance adviser about your practice's obligations. Full details are in the <a href="/solecast/privacy">privacy policy</a>.</p>
+        </section>
+
+        <section id="troubleshooting" aria-labelledby="troubleshooting-title">
+          <h2 id="troubleshooting-title">Troubleshooting</h2>
+          <dl>
+            <dt><strong>“This iPhone can't scan” or “This iPad can't capture scans”</strong></dt>
+            <dd>The device has no TrueDepth camera. See <a href="#devices">Device support</a>.</dd>
+            <dt><strong>“Camera access is off”</strong></dt>
+            <dd>Open iOS Settings › SoleCast and allow Camera. If camera access is restricted by Screen Time or device management, ask whoever manages the device.</dd>
+            <dt><strong>Scanning doesn't start</strong></dt>
+            <dd>Bring the foot inside 20–45 cm and centre it, then hold still for a second. Or tap <strong>Start now</strong>.</dd>
+            <dt><strong>“Lost the foot” during a scan</strong></dt>
+            <dd>Go back slowly to where tracking was lost, and keep the foot still. Plain backgrounds and even light help.</dd>
+            <dt><strong>“Device too hot”</strong></dt>
+            <dd>Let the device cool down, out of direct sun and off the charger, then scan again.</dd>
+            <dt><strong>The package couldn't be generated</strong></dt>
+            <dd>Make room on the device and try again. Nothing is sent until you share the package.</dd>
+            <dt><strong>“Couldn't load plans”</strong></dt>
+            <dd>Check your internet connection and tap Try again. Prices come from the App Store.</dd>
+            <dt><strong>“No active subscription found”</strong></dt>
+            <dd>Make sure you're signed in with the Apple Account you subscribed with, then tap Restore Purchases.</dd>
+          </dl>
+        </section>
+
+        <section id="intended-use" aria-labelledby="intended-use-title">
+          <h2 id="intended-use-title">Accuracy and intended use</h2>
+          <p>Accuracy depends on the device, the protocol and your technique. Check your first scans with your lab before replacing your current casting method. We plan to compare SoleCast scans with a reference scanner across devices, protocols and operators; until that study is published, SoleCast shows no accuracy figures.</p>
+          <p>SoleCast captures the 3D surface shape and linear dimensions of the foot for qualified professionals who fabricate custom orthoses and footwear. It is a measurement tool, not a diagnostic device: it does not detect, assess, treat or recommend treatment for any condition, and it does not recommend products. Dimensions are measurements for fabrication only. See the <a href="/solecast/terms">terms of use</a>.</p>
+        </section>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="disclaimer"><svg aria-hidden="true"><use href="#i-info"/></svg><span>A measurement tool, not a diagnostic device.</span></p>
+        <p class="footer-note">SoleCast captures foot shape and linear dimensions for qualified professionals who make custom orthoses and footwear.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="/solecast/privacy">Privacy</a></li>
+          <li><a href="/solecast/terms">Terms</a></li>
+          <li><a href="/solecast/support" aria-current="page">Support</a></li>
+          <li><a href="mailto:support@qidient.com">support@qidient.com</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="copyright">© 2026 QIDIENT GLOBAL LTD. Apple, iPhone, iPad, Face ID and TrueDepth are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+  </div>
+</footer>
+</body>
+</html>

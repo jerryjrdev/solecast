@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /solecast/404
+
+Sitemap: https://jerryjrdev.github.io/solecast/sitemap.xml

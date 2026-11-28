@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="52" viewBox="0 0 156 52" role="img" aria-label="Download on the App Store (placeholder badge)">
+  <!-- PLACEHOLDER. Replace this file with Apple's official "Download on the App Store"
+       badge (black, US English) from https://developer.apple.com/app-store/marketing/guidelines/
+       Keep the file name, or update the <img> tags in index.html. -->
+  <rect x="0.5" y="0.5" width="155" height="51" rx="10" fill="#000000" stroke="#A6A6A6"/>
+  <text x="78" y="20" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10">Download on the</text>
+  <text x="78" y="39" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600">App Store</text>
+</svg>

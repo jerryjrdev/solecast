@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D Foot Scanner for Orthotics | SoleCast for iPhone and iPad</title>
+<meta name="description" content="SoleCast is a 3D foot scanner for orthotics on Face ID iPhone and iPad Pro. Guided scans, a quality check, CAD-ready STL/OBJ and an order sheet for any lab.">
+<link rel="canonical" href="https://jerryjrdev.github.io/solecast/">
+<meta name="theme-color" content="#F2F4F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D1315" media="(prefers-color-scheme: dark)">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SoleCast">
+<meta property="og:title" content="SoleCast: 3D foot scanner for orthotics">
+<meta property="og:description" content="Scan to protocol, check quality before the patient leaves, and send CAD-ready STL/OBJ with an order sheet to any lab. Patient data stays on the device.">
+<meta property="og:url" content="https://jerryjrdev.github.io/solecast/">
+<meta property="og:image" content="https://jerryjrdev.github.io/solecast/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SoleCast: a plantar foot scan shown as a depth map inside a coverage dial, with foot length, ball width and heel width in millimetres.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6840259685">
+<link rel="icon" href="/solecast/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/solecast/apple-touch-icon.png">
+<link rel="stylesheet" href="/solecast/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "SoleCast: 3D Foot Scanner",
+  "alternateName": "SoleCast",
+  "description": "A 3D foot scanner for podiatrists, pedorthists, orthotists, orthotic and 3D-print insole labs and custom shoemakers. Guided TrueDepth scans to built-in capture protocols, a quality score, fabrication dimensions in millimetres, and CAD-ready STL or OBJ files with a one-page order sheet in one ZIP for any lab. Patient data stays on the device. A measurement tool, not a diagnostic device.",
+  "url": "https://jerryjrdev.github.io/solecast/",
+  "downloadUrl": "https://apps.apple.com/app/id6840259685",
+  "image": "https://jerryjrdev.github.io/solecast/og-image.png",
+  "applicationCategory": "MedicalApplication",
+  "applicationSubCategory": "Orthotic and footwear fabrication",
+  "operatingSystem": "iOS 18.0 or later",
+  "availableOnDevice": "iPhone with Face ID (iPhone XS, XS Max, XR or later); iPad Pro with Face ID",
+  "softwareRequirements": "TrueDepth camera (Face ID) for scanning",
+  "featureList": [
+    "Guided TrueDepth capture with voice cues and haptics",
+    "Built-in protocols: non-weight-bearing plantar, seated semi-weight-bearing, full foot and ankle",
+    "Quality score with retake reasons",
+    "Foot length, ball width, heel width and crop height in millimetres",
+    "Binary STL or OBJ export in millimetres",
+    "One-page order sheet (PDF) and measurements.json in one ZIP per order",
+    "Saved lab profiles with preferred format and file naming",
+    "On-device patient records with Face ID lock and encrypted backup files"
+  ],
+  "isAccessibleForFree": false,
+  "publisher": { "@type": "Organization", "name": "QIDIENT GLOBAL LTD", "url": "https://jerryjrdev.github.io/solecast/" },
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "SoleCast Pro Weekly (7-day free trial)",
+      "price": "13.99",
+      "priceCurrency": "USD",
+      "category": "subscription",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "13.99",
+        "priceCurrency": "USD",
+        "referenceQuantity": { "@type": "QuantitativeValue", "value": 1, "unitCode": "WEE" }
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "SoleCast Pro Yearly (7-day free trial)",
+      "price": "129.99",
+      "priceCurrency": "USD",
+      "category": "subscription",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "129.99",
+        "priceCurrency": "USD",
+        "referenceQuantity": { "@type": "QuantitativeValue", "value": 1, "unitCode": "ANN" }
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is SoleCast?",
+      "acceptedAnswer": { "@type": "Answer", "text": "SoleCast is a 3D foot scanner for iPhone and iPad Pro, made for podiatrists, pedorthists, orthotists, orthotic labs and custom shoemakers. It guides each scan to a built-in capture protocol, scores its quality, measures fabrication dimensions and packages CAD-ready STL or OBJ files with a one-page order sheet for any lab that accepts digital scans." }
+    },
+    {
+      "@type": "Question",
+      "name": "Which devices can scan?",
+      "acceptedAnswer": { "@type": "Answer", "text": "An iPhone with Face ID (iPhone XS, XS Max, XR or later) or an iPad Pro with Face ID, on iOS 18 or later. SoleCast scans with the TrueDepth camera, the one used for Face ID. iPhone SE and iPads with Touch ID can't scan. On those devices you can open the sample patient, records restored from a backup, and orders." }
+    },
+    {
+      "@type": "Question",
+      "name": "Will my lab accept SoleCast files?",
+      "acceptedAnswer": { "@type": "Answer", "text": "SoleCast exports binary STL or OBJ in millimetres, with a one-page order sheet (PDF) and measurements.json, in one ZIP per order. Any lab that accepts STL or OBJ scan files can use them. Ask your lab which format and file naming it prefers and save them in that lab's profile. Send your first three scans alongside your usual cast, or confirm them with your lab." }
+    },
+    {
+      "@type": "Question",
+      "name": "How accurate are the scans?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Accuracy depends on the device, the protocol and your technique. Check your first scans with your lab before replacing your current casting method. We plan to compare SoleCast scans with a reference scanner across devices, protocols and operators. Until that study is published, SoleCast shows no accuracy figures." }
+    },
+    {
+      "@type": "Question",
+      "name": "What is SoleCast intended for?",
+      "acceptedAnswer": { "@type": "Answer", "text": "SoleCast is a measurement tool, not a diagnostic device. It captures the 3D surface shape and linear dimensions of the foot for qualified professionals who fabricate custom orthoses and footwear. It does not detect, assess, treat or recommend treatment for any condition, and it does not recommend products. Foot positioning during capture is the clinician's responsibility." }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is patient data stored? Is SoleCast HIPAA compliant?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Patient data is stored only on your device, encrypted by iOS Data Protection and excluded from iCloud Backup. There is no account, server or cloud sync, and we never receive patient information. HIPAA compliance depends on your practice's policies and safeguards, not on a single app. SoleCast supports them with on-device storage, a Face ID or passcode lock, content hidden in the app switcher and passphrase-encrypted backups." }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need an account?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. There is no sign-up and no sign-in. Your subscription is handled by Apple through your Apple Account." }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does SoleCast cost?",
+      "acceptedAnswer": { "@type": "Answer", "text": "SoleCast Pro is $13.99 per week or $129.99 per year in the US, each with a 7-day free trial for eligible new subscribers. A subscription is needed to use the app. Subscriptions renew automatically until cancelled. Cancel anytime in Settings › your name › Subscriptions, at least 24 hours before the end of the trial or period." }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I move SoleCast to a new device?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Create an encrypted backup in Settings › Backup & restore, and keep the .solecast file somewhere safe. Open the file on the new device and enter your passphrase. We can't recover a forgotten passphrase." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a helper hold the device?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Choose “A helper” in scan setup. The helper holds the iPhone or iPad and follows the large on-screen cues while you position the foot. On iPad, SoleCast plays tones instead of haptics." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!--@SPRITE--><svg class="visually-hidden" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></g></symbol><symbol id="i-check-circle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.8 2.8 5.4-5.5"/></g></symbol><symbol id="i-warn" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.6 21.3 20H2.7z"/><path d="M12 10v4.3"/><circle cx="12" cy="17.2" r=".6"/></g></symbol><symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r=".6"/></g></symbol><symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></g></symbol><symbol id="i-device" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6"/><path d="M10.5 5.2h3"/></g></symbol><symbol id="i-drive" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="10" rx="2.2"/><circle cx="7" cy="12" r=".6"/><path d="M11 12h6"/></g></symbol><symbol id="i-user-x" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="3.6"/><path d="M3.5 20c.8-3.6 3.3-5.6 6.5-5.6 1.2 0 2.3.3 3.2.8"/><path d="M16 15.5l4.5 4.5M20.5 15.5 16 20"/></g></symbol><symbol id="i-send" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.2 13.8"/><path d="M21 3l-6.6 18-4.2-7.2L3 9.6z"/></g></symbol><symbol id="i-key" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15.5" r="4"/><path d="M11 12.5 20 3.5M17 6.5l2.5 2.5M14.5 9l2 2"/></g></symbol><symbol id="i-no-track" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M5.7 5.7l12.6 12.6"/></g></symbol><symbol id="i-pencil" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1-4.2L16 4.8l3.2 3.2L8.2 19z"/></g></symbol><symbol id="i-share" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11M8 7.3l4-3.8 4 3.8"/><path d="M6 11.5v7.5a1.8 1.8 0 0 0 1.8 1.8h8.4A1.8 1.8 0 0 0 18 19v-7.5"/></g></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></symbol><symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.8 7l8.2 6 8.2-6"/></g></symbol><symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5.2c0 4.4-3 8.2-7 9.8-4-1.6-7-5.4-7-9.8V6z"/><path d="M9 12l2.2 2.2L15.2 10"/></g></symbol><symbol id="i-eye-off" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12s3.3-6 9-6 9 6 9 6-3.3 6-9 6-9-6-9-6z"/><circle cx="12" cy="12" r="2.6"/><path d="M4 4l16 16"/></g></symbol><symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3h7.5l4.5 4.5V21h-12z"/><path d="M14 3v4.5h4.5M9 13h6M9 16.5h6"/></g></symbol></svg><!--/@SPRITE-->
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/solecast/" aria-label="SoleCast home"><img src="/solecast/favicon.svg" width="30" height="30" alt="">SoleCast</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#how">How it works</a></li>
+        <li class="nav-optional"><a href="#protocols">Protocols</a></li>
+        <li><a href="#privacy">Privacy</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li class="nav-optional"><a href="#faq">FAQ</a></li>
+        <li><a href="/solecast/support">Support</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">For podiatrists, pedorthists, orthotists, labs and shoemakers</span>
+        <h1 id="hero-title">The 3D foot scanner for orthotics that sends to <span class="accent">any lab</span>.</h1>
+        <p class="lead">Scan a foot to a built-in capture protocol with a Face ID iPhone or iPad Pro. Check the quality score before the patient leaves, then send clean, CAD-ready STL or OBJ files, fabrication dimensions and a one-page order sheet to any lab that accepts digital scans.</p>
+        <div class="cta-row">
+          <a class="store-badge" href="https://apps.apple.com/app/id6840259685"><img src="/solecast/badge-app-store.svg" width="156" height="52" alt="Download SoleCast on the App Store"></a>
+          <a class="btn btn-secondary" href="#how">See how it works</a>
+        </div>
+        <p class="requirements"><svg class="ic-accent" aria-hidden="true"><use href="#i-device"/></svg><span>Requires an iPhone with Face ID (iPhone XS / XR or later) or an iPad Pro with Face ID, on iOS 18 or later. SoleCast checks your device before any price is shown.</span></p>
+        <ul class="chips-inline" aria-label="Highlights">
+          <li>No foam box</li>
+          <li>No lab lock-in</li>
+          <li>No account, no cloud</li>
+        </ul>
+      </div>
+
+      <figure class="instrument" aria-labelledby="hero-fig-cap">
+        <div class="instrument-head">
+          <span class="left"><span class="side-marker" aria-label="Left foot">L</span><span><span class="code mono">AB1234</span> · Non-weight-bearing plantar</span></span>
+          <span class="tag-sample">Synthetic sample</span>
+        </div>
+        <div class="viewer-well"><!--@HERO--><svg viewBox="80 14 440 436" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hero-svg-title hero-svg-desc"><title id="hero-svg-title">Synthetic sample scan</title><desc id="hero-svg-desc">A plantar foot scan shown as a depth map, brighter where the sole is closer to the camera, inside a fully lit 100-tick coverage dial. A ruler from 0 to 260 millimetres shows a foot length of 247 millimetres. Dimension lines mark a ball width of 96 millimetres and a heel width of 64 millimetres.</desc><g class="s-accent" stroke-linecap="round"><line x1="300" y1="38" x2="300" y2="18" stroke-width="3"/><line x1="312.7" y1="28.4" x2="313.3" y2="18.4" stroke-width="2"/><line x1="325.3" y1="29.6" x2="326.6" y2="19.7" stroke-width="2"/><line x1="337.9" y1="31.6" x2="339.7" y2="21.8" stroke-width="2"/><line x1="350.2" y1="34.3" x2="352.7" y2="24.7" stroke-width="2"/><line x1="362.4" y1="37.9" x2="365.5" y2="28.4" stroke-width="2"/><line x1="374.4" y1="42.2" x2="378" y2="32.9" stroke-width="2"/><line x1="386" y1="47.2" x2="390.3" y2="38.2" stroke-width="2"/><line x1="397.3" y1="53" x2="402.1" y2="44.2" stroke-width="2"/><line x1="408.2" y1="59.4" x2="413.6" y2="51" stroke-width="2"/><line x1="412.9" y1="74.7" x2="424.6" y2="58.5" stroke-width="3"/><line x1="428.8" y1="74.4" x2="435.1" y2="66.7" stroke-width="2"/><line x1="438.3" y1="82.7" x2="445.1" y2="75.5" stroke-width="2"/><line x1="447.3" y1="91.7" x2="454.5" y2="84.9" stroke-width="2"/><line x1="455.6" y1="101.2" x2="463.3" y2="94.9" stroke-width="2"/><line x1="463.4" y1="111.3" x2="471.5" y2="105.4" stroke-width="2"/><line x1="470.6" y1="121.8" x2="479" y2="116.4" stroke-width="2"/><line x1="477" y1="132.7" x2="485.8" y2="127.9" stroke-width="2"/><line x1="482.8" y1="144" x2="491.8" y2="139.7" stroke-width="2"/><line x1="487.8" y1="155.6" x2="497.1" y2="152" stroke-width="2"/><line x1="482.6" y1="170.7" x2="501.6" y2="164.5" stroke-width="3"/><line x1="495.7" y1="179.8" x2="505.3" y2="177.3" stroke-width="2"/><line x1="498.4" y1="192.1" x2="508.2" y2="190.3" stroke-width="2"/><line x1="500.4" y1="204.7" x2="510.3" y2="203.4" stroke-width="2"/><line x1="501.6" y1="217.3" x2="511.6" y2="216.7" stroke-width="2"/><line x1="502" y1="230" x2="512" y2="230" stroke-width="2"/><line x1="501.6" y1="242.7" x2="511.6" y2="243.3" stroke-width="2"/><line x1="500.4" y1="255.3" x2="510.3" y2="256.6" stroke-width="2"/><line x1="498.4" y1="267.9" x2="508.2" y2="269.7" stroke-width="2"/><line x1="495.7" y1="280.2" x2="505.3" y2="282.7" stroke-width="2"/><line x1="482.6" y1="289.3" x2="501.6" y2="295.5" stroke-width="3"/><line x1="487.8" y1="304.4" x2="497.1" y2="308" stroke-width="2"/><line x1="482.8" y1="316" x2="491.8" y2="320.3" stroke-width="2"/><line x1="477" y1="327.3" x2="485.8" y2="332.1" stroke-width="2"/><line x1="470.6" y1="338.2" x2="479" y2="343.6" stroke-width="2"/><line x1="463.4" y1="348.7" x2="471.5" y2="354.6" stroke-width="2"/><line x1="455.6" y1="358.8" x2="463.3" y2="365.1" stroke-width="2"/><line x1="447.3" y1="368.3" x2="454.5" y2="375.1" stroke-width="2"/><line x1="438.3" y1="377.3" x2="445.1" y2="384.5" stroke-width="2"/><line x1="428.8" y1="385.6" x2="435.1" y2="393.3" stroke-width="2"/><line x1="412.9" y1="385.3" x2="424.6" y2="401.5" stroke-width="3"/><line x1="408.2" y1="400.6" x2="413.6" y2="409" stroke-width="2"/><line x1="397.3" y1="407" x2="402.1" y2="415.8" stroke-width="2"/><line x1="386" y1="412.8" x2="390.3" y2="421.8" stroke-width="2"/><line x1="374.4" y1="417.8" x2="378" y2="427.1" stroke-width="2"/><line x1="362.4" y1="422.1" x2="365.5" y2="431.6" stroke-width="2"/><line x1="350.2" y1="425.7" x2="352.7" y2="435.3" stroke-width="2"/><line x1="337.9" y1="428.4" x2="339.7" y2="438.2" stroke-width="2"/><line x1="325.3" y1="430.4" x2="326.6" y2="440.3" stroke-width="2"/><line x1="312.7" y1="431.6" x2="313.3" y2="441.6" stroke-width="2"/><line x1="300" y1="422" x2="300" y2="442" stroke-width="3"/><line x1="287.3" y1="431.6" x2="286.7" y2="441.6" stroke-width="2"/><line x1="274.7" y1="430.4" x2="273.4" y2="440.3" stroke-width="2"/><line x1="262.1" y1="428.4" x2="260.3" y2="438.2" stroke-width="2"/><line x1="249.8" y1="425.7" x2="247.3" y2="435.3" stroke-width="2"/><line x1="237.6" y1="422.1" x2="234.5" y2="431.6" stroke-width="2"/><line x1="225.6" y1="417.8" x2="222" y2="427.1" stroke-width="2"/><line x1="214" y1="412.8" x2="209.7" y2="421.8" stroke-width="2"/><line x1="202.7" y1="407" x2="197.9" y2="415.8" stroke-width="2"/><line x1="191.8" y1="400.6" x2="186.4" y2="409" stroke-width="2"/><line x1="187.1" y1="385.3" x2="175.4" y2="401.5" stroke-width="3"/><line x1="171.2" y1="385.6" x2="164.9" y2="393.3" stroke-width="2"/><line x1="161.7" y1="377.3" x2="154.9" y2="384.5" stroke-width="2"/><line x1="152.7" y1="368.3" x2="145.5" y2="375.1" stroke-width="2"/><line x1="144.4" y1="358.8" x2="136.7" y2="365.1" stroke-width="2"/><line x1="136.6" y1="348.7" x2="128.5" y2="354.6" stroke-width="2"/><line x1="129.4" y1="338.2" x2="121" y2="343.6" stroke-width="2"/><line x1="123" y1="327.3" x2="114.2" y2="332.1" stroke-width="2"/><line x1="117.2" y1="316" x2="108.2" y2="320.3" stroke-width="2"/><line x1="112.2" y1="304.4" x2="102.9" y2="308" stroke-width="2"/><line x1="117.4" y1="289.3" x2="98.4" y2="295.5" stroke-width="3"/><line x1="104.3" y1="280.2" x2="94.7" y2="282.7" stroke-width="2"/><line x1="101.6" y1="267.9" x2="91.8" y2="269.7" stroke-width="2"/><line x1="99.6" y1="255.3" x2="89.7" y2="256.6" stroke-width="2"/><line x1="98.4" y1="242.7" x2="88.4" y2="243.3" stroke-width="2"/><line x1="98" y1="230" x2="88" y2="230" stroke-width="2"/><line x1="98.4" y1="217.3" x2="88.4" y2="216.7" stroke-width="2"/><line x1="99.6" y1="204.7" x2="89.7" y2="203.4" stroke-width="2"/><line x1="101.6" y1="192.1" x2="91.8" y2="190.3" stroke-width="2"/><line x1="104.3" y1="179.8" x2="94.7" y2="177.3" stroke-width="2"/><line x1="117.4" y1="170.7" x2="98.4" y2="164.5" stroke-width="3"/><line x1="112.2" y1="155.6" x2="102.9" y2="152" stroke-width="2"/><line x1="117.2" y1="144" x2="108.2" y2="139.7" stroke-width="2"/><line x1="123" y1="132.7" x2="114.2" y2="127.9" stroke-width="2"/><line x1="129.4" y1="121.8" x2="121" y2="116.4" stroke-width="2"/><line x1="136.6" y1="111.3" x2="128.5" y2="105.4" stroke-width="2"/><line x1="144.4" y1="101.2" x2="136.7" y2="94.9" stroke-width="2"/><line x1="152.7" y1="91.7" x2="145.5" y2="84.9" stroke-width="2"/><line x1="161.7" y1="82.7" x2="154.9" y2="75.5" stroke-width="2"/><line x1="171.2" y1="74.4" x2="164.9" y2="66.7" stroke-width="2"/><line x1="187.1" y1="74.7" x2="175.4" y2="58.5" stroke-width="3"/><line x1="191.8" y1="59.4" x2="186.4" y2="51" stroke-width="2"/><line x1="202.7" y1="53" x2="197.9" y2="44.2" stroke-width="2"/><line x1="214" y1="47.2" x2="209.7" y2="38.2" stroke-width="2"/><line x1="225.6" y1="42.2" x2="222" y2="32.9" stroke-width="2"/><line x1="237.6" y1="37.9" x2="234.5" y2="28.4" stroke-width="2"/><line x1="249.8" y1="34.3" x2="247.3" y2="24.7" stroke-width="2"/><line x1="262.1" y1="31.6" x2="260.3" y2="21.8" stroke-width="2"/><line x1="274.7" y1="29.6" x2="273.4" y2="19.7" stroke-width="2"/><line x1="287.3" y1="28.4" x2="286.7" y2="18.4" stroke-width="2"/></g><circle cx="300" cy="230" r="184" fill="none" class="s-hair" stroke-width="1"/><text x="300" y="84" text-anchor="middle" class="t-sans f-ink2" font-size="13">Coverage</text><text x="300" y="104" text-anchor="middle" class="t-mono f-ink" font-size="17" font-weight="600">100%</text><g transform="translate(300 212) rotate(90) scale(1)"><path d="M0.0,130.0 C6.8,130.0 16.7,129.3 22.0,126.0 C27.3,122.7 29.8,117.3 32.0,110.0 C34.2,102.7 34.3,93.3 35.0,82.0 C35.7,70.7 35.2,55.3 36.0,42.0 C36.8,28.7 38.3,14.0 40.0,2.0 C41.7,-10.0 44.3,-20.7 46.0,-30.0 C47.7,-39.3 49.7,-46.2 50.0,-54.0 C50.3,-61.8 49.7,-69.8 48.0,-77.0 C46.3,-84.2 43.7,-91.0 40.0,-97.0 C36.3,-103.0 31.3,-108.5 26.0,-113.0 C20.7,-117.5 14.3,-121.2 8.0,-124.0 C1.7,-126.8 -5.7,-129.5 -12.0,-130.0 C-18.3,-130.5 -24.8,-129.5 -30.0,-127.0 C-35.2,-124.5 -39.7,-120.5 -43.0,-115.0 C-46.3,-109.5 -48.7,-101.8 -50.0,-94.0 C-51.3,-86.2 -51.7,-77.0 -51.0,-68.0 C-50.3,-59.0 -48.5,-49.7 -46.0,-40.0 C-43.5,-30.3 -38.8,-20.3 -36.0,-10.0 C-33.2,0.3 -30.2,11.7 -29.0,22.0 C-27.8,32.3 -28.5,42.0 -29.0,52.0 C-29.5,62.0 -31.8,72.3 -32.0,82.0 C-32.2,91.7 -32.2,102.7 -30.0,110.0 C-27.8,117.3 -24.0,122.7 -19.0,126.0 C-14.0,129.3 -6.8,130.0 0.0,130.0 Z" fill="#2A8F95"/><path d="M-3,119 L-4,119 L-5,119 L-6,119 L-7,118 L-8,118 L-8,118 L-9,118 L-10,118 L-11,117 L-11,117 L-12,117 L-12,116 L-13,116 L-13,115 L-14,115 L-14,115 L-15,114 L-15,113 L-16,113 L-16,112 L-17,111 L-17,111 L-18,110 L-18,110 L-18,109 L-18,108 L-19,107 L-19,107 L-19,106 L-20,105 L-20,104 L-20,104 L-20,103 L-20,102 L-21,101 L-21,100 L-21,100 L-21,99 L-21,98 L-21,97 L-21,96 L-22,95 L-22,94 L-22,93 L-22,92 L-22,91 L-22,90 L-22,89 L-22,88 L-22,87 L-22,86 L-22,85 L-22,84 L-22,83 L-22,82 L-22,81 L-21,80 L-21,79 L-21,78 L-21,77 L-21,77 L-21,76 L-21,75 L-21,74 L-20,73 L-20,72 L-20,72 L-20,71 L-20,70 L-19,69 L-19,68 L-19,68 L-19,67 L-19,66 L-18,65 L-18,65 L-18,64 L-18,63 L-17,62 L-17,62 L-17,61 L-16,60 L-16,60 L-16,59 L-15,58 L-15,58 L-15,57 L-14,57 L-14,56 L-14,55 L-13,54 L-13,54 L-12,53 L-12,53 L-11,52 L-11,52 L-10,51 L-10,51 L-9,50 L-9,50 L-8,50 L-8,49 L-7,49 L-6,49 L-6,48 L-5,48 L-4,47 L-4,47 L-3,47 L-2,46 L-2,46 L-1,46 L-0,45 L0,45 L1,45 L1,44 L2,44 L3,44 L3,43 L4,43 L5,42 L5,42 L6,41 L6,41 L6,40 L7,40 L7,39 L7,38 L8,38 L8,37 L8,36 L9,36 L9,35 L9,34 L9,33 L10,32 L10,31 L10,31 L10,30 L10,29 L11,28 L11,27 L11,26 L11,25 L11,24 L11,24 L11,23 L11,22 L11,21 L11,20 L11,19 L11,18 L11,17 L11,16 L12,15 L12,14 L12,13 L12,12 L12,11 L12,10 L12,9 L12,8 L12,7 L12,6 L12,5 L12,4 L12,3 L12,2 L12,1 L12,0 L12,-1 L12,-2 L11,-3 L11,-4 L11,-5 L11,-5 L11,-6 L11,-7 L11,-8 L10,-9 L10,-10 L10,-10 L10,-11 L9,-12 L9,-12 L9,-13 L8,-14 L8,-14 L8,-15 L7,-15 L7,-16 L7,-16 L6,-17 L6,-18 L5,-18 L5,-18 L4,-19 L3,-19 L3,-20 L2,-20 L1,-21 L1,-21 L0,-21 L-0,-22 L-1,-22 L-2,-22 L-3,-23 L-3,-23 L-4,-23 L-5,-23 L-6,-24 L-6,-24 L-7,-24 L-8,-24 L-9,-25 L-9,-25 L-10,-25 L-11,-25 L-12,-26 L-12,-26 L-13,-26 L-14,-26 L-15,-26 L-15,-27 L-16,-27 L-17,-27 L-18,-28 L-18,-28 L-19,-28 L-20,-28 L-21,-29 L-21,-29 L-22,-29 L-22,-30 L-23,-30 L-24,-30 L-24,-31 L-25,-31 L-26,-32 L-26,-32 L-27,-33 L-27,-33 L-28,-34 L-28,-34 L-29,-35 L-29,-35 L-30,-36 L-30,-36 L-31,-37 L-31,-37 L-31,-38 L-32,-38 L-32,-39 L-32,-39 L-33,-40 L-33,-41 L-34,-42 L-34,-42 L-34,-43 L-35,-43 L-35,-44 L-35,-45 L-36,-46 L-36,-46 L-36,-47 L-37,-48 L-37,-49 L-37,-49 L-37,-50 L-38,-51 L-38,-52 L-38,-52 L-38,-53 L-38,-54 L-39,-55 L-39,-56 L-39,-57 L-39,-57 L-39,-58 L-39,-59 L-39,-60 L-39,-61 L-39,-62 L-39,-63 L-39,-64 L-39,-65 L-39,-66 L-39,-67 L-39,-68 L-39,-69 L-39,-70 L-39,-70 L-39,-71 L-39,-72 L-38,-73 L-38,-73 L-38,-74 L-38,-75 L-37,-76 L-37,-76 L-37,-77 L-37,-78 L-36,-79 L-36,-79 L-36,-80 L-36,-81 L-35,-82 L-35,-83 L-35,-83 L-35,-84 L-35,-85 L-35,-86 L-35,-87 L-35,-88 L-35,-89 L-35,-90 L-35,-91 L-35,-92 L-35,-93 L-35,-94 L-35,-95 L-35,-95 L-35,-96 L-35,-97 L-35,-98 L-35,-99 L-35,-100 L-35,-100 L-35,-101 L-35,-102 L-35,-103 L-35,-104 L-34,-105 L-34,-105 L-34,-106 L-34,-107 L-33,-108 L-33,-108 L-33,-109 L-33,-110 L-32,-110 L-32,-111 L-31,-112 L-31,-112 L-30,-113 L-30,-113 L-29,-114 L-29,-114 L-28,-115 L-28,-115 L-27,-115 L-27,-116 L-26,-116 L-25,-116 L-24,-117 L-23,-117 L-22,-117 L-22,-117 L-21,-117 L-20,-117 L-19,-117 L-19,-117 L-18,-117 L-17,-117 L-16,-116 L-16,-116 L-15,-116 L-14,-116 L-13,-115 L-13,-115 L-12,-114 L-12,-114 L-11,-114 L-11,-113 L-10,-113 L-10,-113 L-9,-112 L-8,-112 L-8,-111 L-7,-111 L-7,-110 L-6,-110 L-5,-109 L-5,-109 L-4,-109 L-4,-108 L-3,-108 L-2,-108 L-1,-107 L-1,-107 L-0,-107 L1,-107 L2,-106 L3,-106 L3,-106 L4,-106 L5,-106 L6,-106 L7,-105 L8,-105 L8,-105 L9,-105 L10,-105 L11,-104 L12,-104 L12,-104 L13,-104 L14,-103 L15,-103 L15,-103 L16,-103 L16,-102 L17,-102 L18,-102 L19,-101 L19,-101 L20,-100 L20,-100 L21,-100 L21,-99 L22,-99 L22,-98 L23,-98 L23,-98 L24,-97 L24,-97 L25,-96 L25,-95 L26,-95 L26,-94 L27,-94 L27,-93 L28,-92 L28,-92 L28,-91 L29,-91 L29,-90 L29,-89 L30,-88 L30,-88 L30,-87 L30,-86 L31,-85 L31,-84 L31,-83 L31,-83 L31,-82 L31,-81 L31,-80 L31,-79 L32,-78 L32,-77 L32,-76 L32,-76 L32,-75 L32,-74 L33,-73 L33,-73 L33,-72 L33,-71 L34,-70 L34,-70 L34,-69 L35,-68 L35,-67 L35,-67 L35,-66 L36,-65 L36,-65 L36,-64 L36,-63 L37,-62 L37,-61 L37,-61 L37,-60 L37,-59 L38,-58 L38,-57 L38,-56 L38,-56 L38,-55 L38,-54 L38,-53 L38,-52 L38,-51 L38,-50 L38,-49 L38,-48 L38,-47 L38,-47 L38,-46 L38,-45 L38,-44 L37,-43 L37,-42 L37,-42 L37,-41 L37,-40 L37,-39 L36,-38 L36,-37 L36,-37 L36,-36 L36,-35 L35,-34 L35,-33 L35,-33 L35,-32 L35,-31 L34,-30 L34,-29 L34,-29 L34,-28 L34,-27 L33,-26 L33,-26 L33,-25 L33,-24 L32,-23 L32,-22 L32,-22 L32,-21 L32,-20 L31,-19 L31,-18 L31,-18 L31,-17 L31,-16 L31,-15 L30,-14 L30,-13 L30,-13 L30,-12 L30,-11 L30,-10 L30,-9 L29,-8 L29,-7 L29,-6 L29,-5 L29,-4 L29,-4 L29,-3 L29,-2 L29,-1 L29,-0 L29,1 L29,2 L29,3 L29,4 L28,5 L28,6 L28,7 L28,8 L28,9 L28,10 L28,11 L28,12 L28,13 L28,13 L28,14 L28,15 L28,16 L28,17 L28,18 L28,19 L28,20 L28,21 L28,22 L27,23 L27,24 L27,25 L27,26 L27,27 L27,28 L27,28 L27,29 L27,30 L27,31 L27,32 L27,33 L27,34 L27,35 L27,36 L27,37 L26,38 L26,39 L26,40 L26,41 L26,42 L26,43 L26,44 L26,45 L26,46 L26,47 L26,48 L26,49 L26,50 L26,51 L26,52 L26,53 L26,54 L26,55 L26,56 L26,57 L26,58 L26,59 L26,60 L26,61 L26,62 L26,63 L26,64 L26,65 L26,66 L26,67 L26,68 L26,69 L26,70 L26,71 L26,72 L26,73 L26,74 L26,75 L26,76 L26,77 L26,78 L26,79 L26,80 L26,81 L26,82 L26,83 L26,83 L26,84 L26,85 L26,86 L26,87 L26,88 L26,89 L26,90 L25,91 L25,92 L25,93 L25,94 L25,94 L25,95 L25,96 L25,97 L24,98 L24,99 L24,99 L24,100 L24,101 L24,102 L23,103 L23,104 L23,104 L23,105 L22,106 L22,107 L22,107 L22,108 L21,108 L21,109 L21,110 L20,111 L20,111 L20,112 L19,112 L19,113 L18,113 L18,114 L18,114 L17,115 L17,115 L16,116 L15,116 L14,117 L14,117 L13,117 L12,118 L11,118 L11,118 L10,118 L9,118 L8,119 L7,119 L6,119 L6,119 L5,119 L4,119 L3,119 L2,119 L1,119 L0,119 L-1,119 L-2,119 L-3,119 Z" fill="#5BBFBB" fill-rule="evenodd" stroke="#04161B" stroke-opacity="0.5" stroke-width="1.2" stroke-linejoin="round"/><path d="M-4,111 L-5,111 L-6,110 L-7,110 L-7,110 L-8,109 L-8,109 L-9,109 L-9,108 L-10,108 L-10,107 L-11,106 L-11,106 L-12,105 L-12,105 L-12,104 L-13,104 L-13,103 L-13,102 L-14,101 L-14,101 L-14,100 L-14,99 L-15,98 L-15,98 L-15,97 L-15,96 L-15,95 L-15,94 L-16,93 L-16,92 L-16,91 L-16,90 L-16,89 L-16,88 L-16,87 L-16,86 L-16,85 L-16,84 L-16,83 L-15,82 L-15,81 L-15,80 L-15,80 L-15,79 L-15,78 L-14,77 L-14,76 L-14,76 L-14,75 L-14,74 L-13,73 L-13,73 L-13,72 L-12,72 L-12,71 L-12,70 L-11,69 L-11,69 L-10,68 L-10,68 L-9,67 L-9,67 L-8,66 L-8,66 L-7,65 L-7,65 L-6,64 L-6,64 L-5,64 L-5,63 L-4,63 L-3,63 L-2,62 L-2,62 L-1,62 L-0,62 L1,61 L1,61 L2,61 L3,61 L4,61 L5,60 L6,60 L6,60 L7,60 L8,60 L9,60 L10,59 L11,59 L12,59 L13,59 L14,59 L15,59 L15,60 L16,60 L17,60 L17,61 L17,62 L18,62 L18,63 L19,64 L19,64 L19,65 L19,66 L19,67 L20,68 L20,69 L20,69 L20,70 L20,71 L20,72 L20,73 L20,74 L21,75 L21,76 L21,77 L21,78 L21,79 L21,80 L21,81 L21,82 L21,83 L21,84 L21,85 L20,86 L20,87 L20,88 L20,89 L20,90 L20,90 L20,91 L20,92 L20,93 L19,94 L19,95 L19,95 L19,96 L19,97 L18,98 L18,98 L18,99 L18,100 L17,101 L17,101 L17,102 L16,103 L16,103 L16,104 L15,105 L15,105 L14,106 L14,106 L14,107 L13,107 L13,108 L12,108 L12,109 L11,109 L10,110 L10,110 L9,110 L8,111 L7,111 L7,111 L6,111 L5,111 L4,112 L3,112 L2,112 L1,112 L0,112 L-1,112 L-2,111 L-3,111 L-4,111 Z M18,-27 L17,-27 L16,-27 L15,-28 L15,-28 L14,-28 L13,-29 L13,-29 L12,-29 L11,-29 L11,-30 L10,-30 L9,-30 L8,-31 L8,-31 L7,-31 L6,-32 L5,-32 L5,-32 L4,-32 L3,-33 L2,-33 L2,-33 L1,-33 L0,-33 L-1,-34 L-1,-34 L-2,-34 L-3,-34 L-4,-35 L-4,-35 L-5,-35 L-6,-35 L-7,-35 L-8,-36 L-9,-36 L-9,-36 L-10,-36 L-11,-37 L-12,-37 L-12,-37 L-13,-37 L-14,-38 L-14,-38 L-15,-38 L-16,-39 L-16,-39 L-17,-39 L-18,-39 L-19,-40 L-19,-40 L-20,-41 L-20,-41 L-21,-41 L-21,-42 L-22,-42 L-22,-42 L-23,-43 L-24,-43 L-24,-44 L-25,-44 L-25,-45 L-26,-45 L-26,-46 L-27,-46 L-27,-47 L-27,-48 L-28,-48 L-28,-49 L-29,-50 L-29,-50 L-29,-51 L-30,-52 L-30,-52 L-30,-53 L-30,-54 L-31,-55 L-31,-56 L-31,-57 L-31,-57 L-31,-58 L-31,-59 L-31,-59 L-31,-60 L-31,-61 L-31,-62 L-30,-63 L-30,-64 L-30,-64 L-30,-65 L-29,-65 L-29,-66 L-29,-67 L-28,-67 L-28,-68 L-27,-68 L-27,-69 L-26,-69 L-26,-70 L-25,-70 L-25,-71 L-24,-71 L-23,-71 L-22,-72 L-22,-72 L-21,-72 L-20,-73 L-19,-73 L-19,-73 L-18,-73 L-17,-73 L-16,-74 L-15,-74 L-14,-74 L-14,-74 L-13,-74 L-12,-74 L-11,-74 L-10,-74 L-9,-74 L-8,-74 L-7,-74 L-6,-74 L-5,-74 L-5,-74 L-4,-74 L-3,-74 L-2,-74 L-1,-74 L-0,-74 L1,-74 L2,-74 L3,-73 L4,-73 L5,-73 L6,-73 L6,-73 L7,-73 L8,-73 L9,-73 L10,-72 L11,-72 L11,-72 L12,-72 L13,-71 L14,-71 L14,-71 L15,-71 L15,-70 L16,-70 L17,-70 L18,-69 L18,-69 L19,-68 L19,-68 L20,-68 L20,-67 L21,-67 L21,-67 L22,-66 L23,-66 L23,-65 L24,-65 L24,-64 L25,-64 L25,-63 L25,-63 L26,-62 L26,-61 L27,-61 L27,-60 L28,-59 L28,-59 L28,-58 L29,-58 L29,-57 L29,-56 L30,-55 L30,-55 L30,-54 L30,-53 L30,-52 L31,-51 L31,-50 L31,-49 L31,-48 L31,-47 L31,-46 L31,-45 L30,-44 L30,-43 L30,-42 L30,-42 L30,-41 L30,-40 L29,-39 L29,-39 L29,-38 L29,-37 L28,-36 L28,-36 L28,-35 L27,-34 L27,-34 L27,-33 L26,-32 L26,-32 L26,-31 L25,-31 L25,-30 L25,-30 L24,-29 L24,-29 L23,-28 L22,-28 L21,-27 L21,-27 L20,-27 L19,-27 L18,-27 Z" fill="#A8E2DC" fill-rule="evenodd" stroke="#04161B" stroke-opacity="0.5" stroke-width="1.2" stroke-linejoin="round"/><path d="M-1,102 L-2,102 L-3,102 L-3,101 L-4,101 L-5,100 L-5,100 L-6,99 L-6,99 L-7,98 L-7,98 L-7,97 L-8,96 L-8,96 L-8,95 L-8,94 L-9,93 L-9,93 L-9,92 L-9,91 L-9,90 L-9,89 L-9,88 L-9,87 L-9,86 L-9,85 L-9,84 L-9,84 L-9,83 L-9,82 L-8,81 L-8,81 L-8,80 L-7,79 L-7,79 L-7,78 L-6,78 L-6,77 L-6,77 L-5,76 L-5,76 L-4,75 L-3,75 L-3,74 L-2,74 L-1,73 L-1,73 L-0,73 L1,73 L2,72 L3,72 L4,72 L5,72 L6,72 L7,73 L8,73 L8,73 L9,73 L9,74 L10,74 L11,74 L11,75 L12,75 L12,76 L12,77 L13,77 L13,78 L13,79 L14,80 L14,81 L14,81 L14,82 L14,83 L14,84 L14,85 L14,86 L14,87 L14,88 L14,88 L14,89 L14,90 L13,91 L13,92 L13,92 L13,93 L13,94 L12,94 L12,95 L12,96 L11,97 L11,97 L10,98 L10,98 L9,99 L9,99 L8,100 L8,100 L7,101 L7,101 L6,101 L6,102 L5,102 L4,102 L3,102 L2,102 L1,102 L0,102 L-1,102 Z M9,-40 L8,-40 L7,-40 L6,-40 L5,-41 L4,-41 L4,-41 L3,-41 L2,-41 L1,-42 L0,-42 L-0,-42 L-1,-42 L-2,-42 L-3,-43 L-4,-43 L-4,-43 L-5,-43 L-6,-43 L-7,-44 L-7,-44 L-8,-44 L-9,-44 L-10,-45 L-10,-45 L-11,-45 L-11,-46 L-12,-46 L-13,-46 L-13,-47 L-14,-47 L-15,-48 L-15,-48 L-16,-49 L-16,-49 L-17,-50 L-17,-50 L-18,-51 L-18,-51 L-19,-52 L-19,-52 L-19,-53 L-19,-54 L-20,-55 L-20,-56 L-20,-57 L-20,-58 L-19,-59 L-19,-59 L-19,-60 L-18,-60 L-18,-61 L-17,-61 L-17,-62 L-16,-62 L-15,-63 L-15,-63 L-14,-64 L-14,-64 L-13,-64 L-12,-64 L-11,-64 L-10,-65 L-9,-65 L-9,-65 L-8,-65 L-7,-65 L-6,-65 L-5,-65 L-4,-65 L-3,-65 L-2,-65 L-2,-65 L-1,-65 L-0,-65 L1,-65 L2,-65 L3,-64 L4,-64 L5,-64 L5,-64 L6,-64 L7,-64 L8,-63 L8,-63 L9,-63 L10,-63 L11,-62 L11,-62 L12,-62 L12,-61 L13,-61 L14,-61 L15,-60 L15,-60 L16,-59 L16,-59 L17,-59 L17,-58 L18,-58 L18,-57 L19,-57 L19,-56 L20,-55 L20,-55 L21,-54 L21,-54 L21,-53 L21,-52 L22,-51 L22,-51 L22,-50 L22,-49 L22,-48 L22,-47 L22,-47 L22,-46 L22,-45 L21,-44 L21,-44 L21,-43 L20,-42 L20,-42 L19,-41 L19,-41 L18,-41 L18,-40 L17,-40 L16,-40 L15,-40 L14,-40 L13,-40 L12,-40 L11,-40 L10,-40 L9,-40 Z" fill="#EFFBF9" fill-rule="evenodd" stroke="#04161B" stroke-opacity="0.5" stroke-width="1.2" stroke-linejoin="round"/><path d="M0.0,130.0 C6.8,130.0 16.7,129.3 22.0,126.0 C27.3,122.7 29.8,117.3 32.0,110.0 C34.2,102.7 34.3,93.3 35.0,82.0 C35.7,70.7 35.2,55.3 36.0,42.0 C36.8,28.7 38.3,14.0 40.0,2.0 C41.7,-10.0 44.3,-20.7 46.0,-30.0 C47.7,-39.3 49.7,-46.2 50.0,-54.0 C50.3,-61.8 49.7,-69.8 48.0,-77.0 C46.3,-84.2 43.7,-91.0 40.0,-97.0 C36.3,-103.0 31.3,-108.5 26.0,-113.0 C20.7,-117.5 14.3,-121.2 8.0,-124.0 C1.7,-126.8 -5.7,-129.5 -12.0,-130.0 C-18.3,-130.5 -24.8,-129.5 -30.0,-127.0 C-35.2,-124.5 -39.7,-120.5 -43.0,-115.0 C-46.3,-109.5 -48.7,-101.8 -50.0,-94.0 C-51.3,-86.2 -51.7,-77.0 -51.0,-68.0 C-50.3,-59.0 -48.5,-49.7 -46.0,-40.0 C-43.5,-30.3 -38.8,-20.3 -36.0,-10.0 C-33.2,0.3 -30.2,11.7 -29.0,22.0 C-27.8,32.3 -28.5,42.0 -29.0,52.0 C-29.5,62.0 -31.8,72.3 -32.0,82.0 C-32.2,91.7 -32.2,102.7 -30.0,110.0 C-27.8,117.3 -24.0,122.7 -19.0,126.0 C-14.0,129.3 -6.8,130.0 0.0,130.0 Z" fill="none" stroke="#04161B" stroke-opacity="0.6" stroke-width="1.6"/></g><g class="s-ink" stroke-width="1.5"><line x1="368" y1="159" x2="368" y2="264"/><line x1="363" y1="159" x2="373" y2="159"/><line x1="363" y1="264" x2="373" y2="264"/></g><text x="368" y="150" text-anchor="middle" class="t-mono f-ink" font-size="13" font-weight="600">96 mm</text><g class="s-ink" stroke-width="1.5"><line x1="211.7" y1="178.5" x2="211.7" y2="248.4"/><line x1="206.7" y1="178.5" x2="216.7" y2="178.5"/><line x1="206.7" y1="248.4" x2="216.7" y2="248.4"/></g><text x="211.7" y="169.5" text-anchor="middle" class="t-mono f-ink" font-size="13" font-weight="600">64 mm</text><g class="s-tick" stroke-width="1" stroke-dasharray="3 3"><line x1="164.2" y1="212" x2="164.2" y2="299"/><line x1="436" y1="212" x2="436" y2="299"/></g><rect x="164.2" y="301" width="271.7" height="5" rx="1" class="f-accent"/><text x="436" y="295" text-anchor="end" class="t-mono f-accent" font-size="13" font-weight="600">247 mm</text><g class="s-tick" stroke-width="1.2"><line x1="164.2" y1="308" x2="450.1" y2="308"/><line x1="164.2" y1="308" x2="164.2" y2="319"/><line x1="175.2" y1="308" x2="175.2" y2="313"/><line x1="186.2" y1="308" x2="186.2" y2="313"/><line x1="197.2" y1="308" x2="197.2" y2="313"/><line x1="208.2" y1="308" x2="208.2" y2="313"/><line x1="219.2" y1="308" x2="219.2" y2="319"/><line x1="230.2" y1="308" x2="230.2" y2="313"/><line x1="241.2" y1="308" x2="241.2" y2="313"/><line x1="252.2" y1="308" x2="252.2" y2="313"/><line x1="263.2" y1="308" x2="263.2" y2="313"/><line x1="274.2" y1="308" x2="274.2" y2="319"/><line x1="285.2" y1="308" x2="285.2" y2="313"/><line x1="296.1" y1="308" x2="296.1" y2="313"/><line x1="307.1" y1="308" x2="307.1" y2="313"/><line x1="318.1" y1="308" x2="318.1" y2="313"/><line x1="329.1" y1="308" x2="329.1" y2="319"/><line x1="340.1" y1="308" x2="340.1" y2="313"/><line x1="351.2" y1="308" x2="351.2" y2="313"/><line x1="362.2" y1="308" x2="362.2" y2="313"/><line x1="373.2" y1="308" x2="373.2" y2="313"/><line x1="384.2" y1="308" x2="384.2" y2="319"/><line x1="395.2" y1="308" x2="395.2" y2="313"/><line x1="406.2" y1="308" x2="406.2" y2="313"/><line x1="417.2" y1="308" x2="417.2" y2="313"/><line x1="428.1" y1="308" x2="428.1" y2="313"/><line x1="439.1" y1="308" x2="439.1" y2="319"/><line x1="450.1" y1="308" x2="450.1" y2="313"/></g><g class="t-mono f-ink2" font-size="12"><text x="164.2" y="333" text-anchor="middle">0</text><text x="219.2" y="333" text-anchor="middle">50</text><text x="274.2" y="333" text-anchor="middle">100</text><text x="329.1" y="333" text-anchor="middle">150</text><text x="384.2" y="333" text-anchor="middle">200</text><text x="439.1" y="333" text-anchor="middle">250</text></g><text x="300" y="354" text-anchor="middle" class="t-sans f-ink2" font-size="12">X (mm) · +X toward the toes</text></svg><!--/@HERO--></div>
+        <dl class="dim-grid">
+          <div><dt>Foot length</dt><dd>247<span>mm</span></dd></div>
+          <div><dt>Ball width</dt><dd>96<span>mm</span></dd></div>
+          <div><dt>Heel width</dt><dd>64<span>mm</span></dd></div>
+          <div><dt>Crop height</dt><dd>60<span>mm</span></dd></div>
+        </dl>
+        <figcaption class="instrument-foot" id="hero-fig-cap">
+          <span class="q-pill"><svg aria-hidden="true"><use href="#i-check-circle"/></svg>Quality <span class="mono">86</span> · Good</span>
+          <span>Illustration of a synthetic sample scan. Measurements for fabrication only.</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section class="section" id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Why SoleCast</span>
+        <h2 id="why-title">One capture method for every lab you use</h2>
+        <p>Most custom orthoses still start with a plaster cast or a foam impression box. Digital capture exists, but it is split across tools that each do part of the job.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Foam boxes and plaster casts</h3>
+          <p>Messy, costly to ship, can distort in transit, and can't be checked before they leave the clinic.</p>
+          <p class="then"><svg class="ic-accent" aria-hidden="true"><use href="#i-arrow"/></svg><span>A quality score with retake reasons, before the patient leaves.</span></p>
+        </article>
+        <article class="card">
+          <h3>One scanner app per lab</h3>
+          <p>A lab's own scanner app sends to that lab. Two labs can mean two apps, two accounts and two ways of capturing.</p>
+          <p class="then"><svg class="ic-accent" aria-hidden="true"><use href="#i-arrow"/></svg><span>One capture method. Send to any lab that accepts digital scans.</span></p>
+        </article>
+        <article class="card">
+          <h3>Generic 3D scanning</h3>
+          <p>A raw mesh of the foot plus the floor, the leg and the room, with no protocol, no crop and no dimensions. Someone cleans every scan by hand.</p>
+          <p class="then"><svg class="ic-accent" aria-hidden="true"><use href="#i-arrow"/></svg><span>Background removed, cropped at the protocol height, aligned heel to toe.</span></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">How it works</span>
+        <h2 id="how-title">Three steps, every visit</h2>
+        <p>Scan to protocol, check quality, send to any lab. A two-foot order takes a few minutes, and nothing passes through our servers.</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <div class="step-body">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Scan to protocol</h3>
+            <p>Pick a protocol and a side. Voice cues and haptics guide you, so one hand can hold the foot. Scanning starts when the foot is in range and centred, and stops when coverage is reached.</p>
+          </div>
+          <figure class="step-figure">
+            <!--@DIST--><svg viewBox="0 0 320 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="dist-title"><title id="dist-title">Distance scale from 15 to 55 centimetres. Scanning starts automatically between 20 and 45 centimetres. Marker at 31 centimetres, in range.</title><defs><pattern id="hatch-dist" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" class="s-tick" stroke-width="1.4"/></pattern></defs><text x="16" y="18" class="t-mono f-ink" font-size="14" font-weight="600">31 cm · in range</text><text x="16" y="40" class="t-sans f-ink2" font-size="11">Too close</text><text x="304" y="40" text-anchor="end" class="t-sans f-ink2" font-size="11">Too far</text><rect x="16" y="46" width="36" height="8" fill="url(#hatch-dist)"/><rect x="232" y="46" width="72" height="8" fill="url(#hatch-dist)"/><rect x="52" y="46" width="180" height="8" class="f-accent"/><g class="s-tick" stroke-width="1.1"><line x1="16" y1="58" x2="304" y2="58"/><line x1="16" y1="58" x2="16" y2="68"/><line x1="23.2" y1="58" x2="23.2" y2="62"/><line x1="30.4" y1="58" x2="30.4" y2="62"/><line x1="37.6" y1="58" x2="37.6" y2="62"/><line x1="44.8" y1="58" x2="44.8" y2="62"/><line x1="52" y1="58" x2="52" y2="68"/><line x1="59.2" y1="58" x2="59.2" y2="62"/><line x1="66.4" y1="58" x2="66.4" y2="62"/><line x1="73.6" y1="58" x2="73.6" y2="62"/><line x1="80.8" y1="58" x2="80.8" y2="62"/><line x1="88" y1="58" x2="88" y2="68"/><line x1="95.2" y1="58" x2="95.2" y2="62"/><line x1="102.4" y1="58" x2="102.4" y2="62"/><line x1="109.6" y1="58" x2="109.6" y2="62"/><line x1="116.8" y1="58" x2="116.8" y2="62"/><line x1="124" y1="58" x2="124" y2="68"/><line x1="131.2" y1="58" x2="131.2" y2="62"/><line x1="138.4" y1="58" x2="138.4" y2="62"/><line x1="145.6" y1="58" x2="145.6" y2="62"/><line x1="152.8" y1="58" x2="152.8" y2="62"/><line x1="160" y1="58" x2="160" y2="68"/><line x1="167.2" y1="58" x2="167.2" y2="62"/><line x1="174.4" y1="58" x2="174.4" y2="62"/><line x1="181.6" y1="58" x2="181.6" y2="62"/><line x1="188.8" y1="58" x2="188.8" y2="62"/><line x1="196" y1="58" x2="196" y2="68"/><line x1="203.2" y1="58" x2="203.2" y2="62"/><line x1="210.4" y1="58" x2="210.4" y2="62"/><line x1="217.6" y1="58" x2="217.6" y2="62"/><line x1="224.8" y1="58" x2="224.8" y2="62"/><line x1="232" y1="58" x2="232" y2="68"/><line x1="239.2" y1="58" x2="239.2" y2="62"/><line x1="246.4" y1="58" x2="246.4" y2="62"/><line x1="253.6" y1="58" x2="253.6" y2="62"/><line x1="260.8" y1="58" x2="260.8" y2="62"/><line x1="268" y1="58" x2="268" y2="68"/><line x1="275.2" y1="58" x2="275.2" y2="62"/><line x1="282.4" y1="58" x2="282.4" y2="62"/><line x1="289.6" y1="58" x2="289.6" y2="62"/><line x1="296.8" y1="58" x2="296.8" y2="62"/><line x1="304" y1="58" x2="304" y2="68"/></g><g class="t-mono f-ink2" font-size="11"><text x="16" y="82" text-anchor="middle">15</text><text x="52" y="82" text-anchor="middle">20</text><text x="88" y="82" text-anchor="middle">25</text><text x="124" y="82" text-anchor="middle">30</text><text x="160" y="82" text-anchor="middle">35</text><text x="196" y="82" text-anchor="middle">40</text><text x="232" y="82" text-anchor="middle">45</text><text x="268" y="82" text-anchor="middle">50</text><text x="304" y="82" text-anchor="middle">55</text></g><g class="f-ink"><path d="M125.2,34 L137.2,34 L131.2,43 Z"/></g><line x1="131.2" y1="43" x2="131.2" y2="70" class="s-ink" stroke-width="2"/><text x="160" y="97" text-anchor="middle" class="t-sans f-ink2" font-size="11">Auto-start band 20–45 cm</text></svg><!--/@DIST-->
+            <figcaption>Distance scale from the capture screen. Scanning starts on its own inside the 20–45 cm band.</figcaption>
+          </figure>
+        </li>
+        <li class="step">
+          <div class="step-body">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Check quality and dimensions</h3>
+            <p>A 0–100 quality score with retake reasons, from plantar coverage, gaps in the surface, a foot-length check, tracking losses and depth frames. Plus foot length, ball width and heel width in millimetres.</p>
+          </div>
+          <figure class="step-figure">
+            <!--@QUAL--><svg viewBox="0 0 320 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="qual-title"><title id="qual-title">Quality scale from 0 to 100. Below 60 is Retake, 60 to 79 is Warning, 80 or more is Good. Example score 86, Good.</title><text x="16" y="18" class="t-mono f-ink" font-size="14" font-weight="600">86 · Good</text><rect x="16" y="44" width="172.8" height="8" class="f-bad"/><rect x="188.8" y="44" width="57.6" height="8" class="f-warn"/><rect x="246.4" y="44" width="57.6" height="8" class="f-good"/><g class="s-tick" stroke-width="1.1"><line x1="16" y1="56" x2="304" y2="56"/><line x1="16" y1="56" x2="16" y2="66"/><line x1="44.8" y1="56" x2="44.8" y2="60"/><line x1="73.6" y1="56" x2="73.6" y2="60"/><line x1="102.4" y1="56" x2="102.4" y2="60"/><line x1="131.2" y1="56" x2="131.2" y2="60"/><line x1="160" y1="56" x2="160" y2="60"/><line x1="188.8" y1="56" x2="188.8" y2="66"/><line x1="217.6" y1="56" x2="217.6" y2="60"/><line x1="246.4" y1="56" x2="246.4" y2="66"/><line x1="275.2" y1="56" x2="275.2" y2="60"/><line x1="304" y1="56" x2="304" y2="66"/></g><g class="t-mono f-ink2" font-size="11"><text x="16" y="79" text-anchor="start">0</text><text x="188.8" y="79" text-anchor="middle">60</text><text x="246.4" y="79" text-anchor="middle">80</text><text x="304" y="79" text-anchor="end">100</text></g><g class="t-sans f-ink2" font-size="11"><text x="102.4" y="96" text-anchor="middle">Retake</text><text x="217.6" y="96" text-anchor="middle">Warning</text><text x="275.2" y="96" text-anchor="middle">Good</text></g><path d="M257.7,32 L269.7,32 L263.7,41 Z" class="f-ink"/><line x1="263.7" y1="41" x2="263.7" y2="62" class="s-ink" stroke-width="2"/></svg><!--/@QUAL-->
+            <figcaption>Good is 80 or more. Warning (60–79) can be sent with a printed warning. Below 60, SoleCast asks for a retake.</figcaption>
+          </figure>
+        </li>
+        <li class="step">
+          <div class="step-body">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Send to any lab</h3>
+            <p>STL or OBJ files, an order sheet and measurements in one ZIP, by Mail, Files, AirDrop or your lab's portal. Then mark the order as sent.</p>
+          </div>
+          <figure class="step-figure">
+            <ul class="file-list" aria-label="Example order package">
+              <li class="zip"><span>AB1234_20261120_AcmeOrthoticLab.zip</span></li>
+              <li><span class="branch" aria-hidden="true">├</span><span>AB1234_L_20261120.stl</span><span class="kind">Left mesh</span></li>
+              <li><span class="branch" aria-hidden="true">├</span><span>AB1234_R_20261120.stl</span><span class="kind">Right mesh</span></li>
+              <li><span class="branch" aria-hidden="true">├</span><span>order.pdf</span><span class="kind">Order sheet</span></li>
+              <li><span class="branch" aria-hidden="true">└</span><span>measurements.json</span><span class="kind">Dimensions</span></li>
+            </ul>
+            <ul class="via" aria-label="Send with">
+              <li>Mail</li><li>Files</li><li>AirDrop</li><li>Lab portal</li>
+            </ul>
+            <figcaption>Example package for a fictional lab. File names follow each lab's naming pattern.</figcaption>
+          </figure>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Protocols -->
+  <section class="section" id="protocols" aria-labelledby="protocols-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Capture protocols</span>
+        <h2 id="protocols-title">Built-in protocols for orthoses and lasts</h2>
+        <p>Each protocol sets the positioning steps, the surfaces to cover, the crop height and whether the support surface is removed. You choose the foot position; SoleCast records the shape you hold.</p>
+      </div>
+      <div class="protocols">
+        <article class="card protocol">
+          <h3>Non-weight-bearing plantar</h3>
+          <p>The foam-box replacement. Patient prone or supine, foot relaxed past the end of the table. Sweep across the sole, then the medial and lateral sides and the heel.</p>
+          <span class="crop">Crop 60 mm</span>
+          <div class="crop-scale-wrap"><!--@CROP60--><svg viewBox="0 0 300 62" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Crop scale from 40 to 100 millimetres, protocol default 60 millimetres"><rect x="14" y="22" width="90.7" height="4" class="f-accent" opacity="0.35"/><g class="s-tick" stroke-width="1.1"><line x1="14" y1="30" x2="286" y2="30"/><line x1="14" y1="30" x2="14" y2="39"/><line x1="36.7" y1="30" x2="36.7" y2="34"/><line x1="59.3" y1="30" x2="59.3" y2="34"/><line x1="82" y1="30" x2="82" y2="34"/><line x1="104.7" y1="30" x2="104.7" y2="39"/><line x1="127.3" y1="30" x2="127.3" y2="34"/><line x1="150" y1="30" x2="150" y2="34"/><line x1="172.7" y1="30" x2="172.7" y2="34"/><line x1="195.3" y1="30" x2="195.3" y2="39"/><line x1="218" y1="30" x2="218" y2="34"/><line x1="240.7" y1="30" x2="240.7" y2="34"/><line x1="263.3" y1="30" x2="263.3" y2="34"/><line x1="286" y1="30" x2="286" y2="39"/></g><g class="t-mono f-ink2" font-size="11"><text x="14" y="54" text-anchor="start">40</text><text x="104.7" y="54" text-anchor="middle">60</text><text x="195.3" y="54" text-anchor="middle">80</text><text x="286" y="54" text-anchor="end">100</text></g><path d="M98.7,10 L110.7,10 L104.7,19 Z" class="f-accent"/><line x1="104.7" y1="19" x2="104.7" y2="40" class="s-accent" stroke-width="2"/></svg><!--/@CROP60--></div>
+        </article>
+        <article class="card protocol">
+          <h3>Seated semi-weight-bearing</h3>
+          <p>Patient seated, knee at about 90°, foot resting on a plain, contrasting mat that SoleCast removes from the model. Orbit about 180° at foot level.</p>
+          <span class="crop">Crop 80 mm</span>
+          <div class="crop-scale-wrap"><!--@CROP80--><svg viewBox="0 0 300 62" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Crop scale from 40 to 100 millimetres, protocol default 80 millimetres"><rect x="14" y="22" width="181.3" height="4" class="f-accent" opacity="0.35"/><g class="s-tick" stroke-width="1.1"><line x1="14" y1="30" x2="286" y2="30"/><line x1="14" y1="30" x2="14" y2="39"/><line x1="36.7" y1="30" x2="36.7" y2="34"/><line x1="59.3" y1="30" x2="59.3" y2="34"/><line x1="82" y1="30" x2="82" y2="34"/><line x1="104.7" y1="30" x2="104.7" y2="39"/><line x1="127.3" y1="30" x2="127.3" y2="34"/><line x1="150" y1="30" x2="150" y2="34"/><line x1="172.7" y1="30" x2="172.7" y2="34"/><line x1="195.3" y1="30" x2="195.3" y2="39"/><line x1="218" y1="30" x2="218" y2="34"/><line x1="240.7" y1="30" x2="240.7" y2="34"/><line x1="263.3" y1="30" x2="263.3" y2="34"/><line x1="286" y1="30" x2="286" y2="39"/></g><g class="t-mono f-ink2" font-size="11"><text x="14" y="54" text-anchor="start">40</text><text x="104.7" y="54" text-anchor="middle">60</text><text x="195.3" y="54" text-anchor="middle">80</text><text x="286" y="54" text-anchor="end">100</text></g><path d="M189.3,10 L201.3,10 L195.3,19 Z" class="f-accent"/><line x1="195.3" y1="19" x2="195.3" y2="40" class="s-accent" stroke-width="2"/></svg><!--/@CROP80--></div>
+        </article>
+        <article class="card protocol">
+          <h3>Full foot + ankle</h3>
+          <p>For footwear lasts. Patient seated or standing, foot on the mat. A wider orbit of about 270°, including the heel and the ankle.</p>
+          <span class="crop">Crop 100 mm</span>
+          <div class="crop-scale-wrap"><!--@CROP100--><svg viewBox="0 0 300 62" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Crop scale from 40 to 100 millimetres, protocol default 100 millimetres"><rect x="14" y="22" width="272" height="4" class="f-accent" opacity="0.35"/><g class="s-tick" stroke-width="1.1"><line x1="14" y1="30" x2="286" y2="30"/><line x1="14" y1="30" x2="14" y2="39"/><line x1="36.7" y1="30" x2="36.7" y2="34"/><line x1="59.3" y1="30" x2="59.3" y2="34"/><line x1="82" y1="30" x2="82" y2="34"/><line x1="104.7" y1="30" x2="104.7" y2="39"/><line x1="127.3" y1="30" x2="127.3" y2="34"/><line x1="150" y1="30" x2="150" y2="34"/><line x1="172.7" y1="30" x2="172.7" y2="34"/><line x1="195.3" y1="30" x2="195.3" y2="39"/><line x1="218" y1="30" x2="218" y2="34"/><line x1="240.7" y1="30" x2="240.7" y2="34"/><line x1="263.3" y1="30" x2="263.3" y2="34"/><line x1="286" y1="30" x2="286" y2="39"/></g><g class="t-mono f-ink2" font-size="11"><text x="14" y="54" text-anchor="start">40</text><text x="104.7" y="54" text-anchor="middle">60</text><text x="195.3" y="54" text-anchor="middle">80</text><text x="286" y="54" text-anchor="end">100</text></g><path d="M280,10 L292,10 L286,19 Z" class="f-accent"/><line x1="286" y1="19" x2="286" y2="40" class="s-accent" stroke-width="2"/></svg><!--/@CROP100--></div>
+        </article>
+      </div>
+      <p class="fine" id="crop-note">Crop height is measured above the lowest point of the sole and can be adjusted on review between 40 and 100 mm. In helper mode, a helper holds the device and watches the screen while you position the foot. Foot positioning during capture is the clinician's responsibility.</p>
+    </div>
+  </section>
+
+  <!-- Package + dimensions -->
+  <section class="section" id="package" aria-labelledby="package-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Lab-ready output</span>
+        <h2 id="package-title">CAD-ready files and an order sheet, for any lab</h2>
+        <p>Save each lab once with its email, upload portal, preferred format and file naming. Every order becomes one ZIP your lab can open.</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <table class="spec-table">
+            <caption class="visually-hidden">What an order package contains</caption>
+            <tbody>
+              <tr><th scope="row">Mesh files</th><td>Binary STL or OBJ for the left and right foot, in millimetres. Background and support surface removed, cropped and simplified.</td></tr>
+              <tr><th scope="row"><span class="mono">order.pdf</span></th><td>One page: clinic header, patient code, protocol, device, quality, dimensions and your Rx notes (device type, posting, top cover, length).</td></tr>
+              <tr><th scope="row"><span class="mono">measurements.json</span></th><td>Dimensions and capture details in a machine-readable file.</td></tr>
+              <tr><th scope="row">Coordinate frame</th><td>Origin at the lowest point of the heel, +X toward the toes, +Z up.</td></tr>
+              <tr><th scope="row">Patient name</th><td>Prints on the order sheet only when you turn it on. File names and <span class="mono">measurements.json</span> use the patient code.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <ul class="order-rows" aria-label="Example orders with status">
+            <li><span class="who"><span class="mono">AB1234</span><span>Acme Orthotic Lab · STL</span></span><span class="chip chip-sent"><svg aria-hidden="true"><use href="#i-send"/></svg>Sent</span></li>
+            <li><span class="who"><span class="mono">KD0412</span><span>Acme Orthotic Lab · STL</span></span><span class="chip chip-exported"><svg aria-hidden="true"><use href="#i-share"/></svg>Exported</span></li>
+            <li><span class="who"><span class="mono">MR2290</span><span>Acme Last Workshop · OBJ</span></span><span class="chip chip-draft"><svg aria-hidden="true"><use href="#i-pencil"/></svg>Draft</span></li>
+          </ul>
+          <p class="fine" id="orders-note">Every order shows where it stands: Draft, Exported or Sent. Example data with fictional labs.</p>
+        </div>
+      </div>
+
+      <div class="grid-2 subgrid" id="dimensions">
+        <div>
+          <h3 class="kicker">Fabrication dimensions, in millimetres</h3>
+          <table class="spec-table">
+            <caption class="visually-hidden">How SoleCast measures</caption>
+            <tbody>
+              <tr><th scope="row">Foot length</th><td>The extent of the model along its heel-to-toe axis.</td></tr>
+              <tr><th scope="row">Ball width</th><td>The greatest width across that axis between 55% and 80% of foot length from the heel.</td></tr>
+              <tr><th scope="row">Heel width</th><td>The width across that axis at 15–20% of foot length from the heel.</td></tr>
+              <tr><th scope="row">Crop height</th><td>The height of the crop plane above the lowest point of the sole.</td></tr>
+            </tbody>
+          </table>
+          <p class="fine" id="dims-note">Measurements for fabrication only. SoleCast reports shape and linear dimensions, nothing else.</p>
+        </div>
+        <div>
+          <h3 class="kicker">About accuracy</h3>
+          <div class="note">
+            <svg aria-hidden="true"><use href="#i-info"/></svg>
+            <div>
+              <p>Accuracy depends on the device, the protocol and your technique. Check your first scans with your lab before replacing your current casting method.</p>
+              <p class="muted">We plan to compare SoleCast scans with a reference scanner across devices, protocols and operators. Until that study is published, SoleCast shows no accuracy figures, in the app or here.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who + devices -->
+  <section class="section" id="who" aria-labelledby="who-title">
+    <div class="wrap">
+      <div class="grid-2">
+        <div>
+          <div class="section-head">
+            <span class="kicker">Who it's for</span>
+            <h2 id="who-title">Built for the people who make the device</h2>
+            <div class="ruler-edge" aria-hidden="true"></div>
+          </div>
+          <ul class="audience">
+            <li><strong>Podiatrists</strong><span>Custom foot orthoses for one lab or several, without foam boxes.</span></li>
+            <li><strong>Pedorthists</strong><span>Foot and ankle geometry and clean STL for your CAD or your lab.</span></li>
+            <li><strong>Orthotists and O&amp;P clinics</strong><span>One capture protocol for every clinician on the team.</span></li>
+            <li><strong>Orthotic and 3D-print insole labs</strong><span>Scan in-house and export clean STL or OBJ for your CAD.</span></li>
+            <li><strong>Custom shoemakers and last makers</strong><span>Foot and ankle shapes with dimensions, as a starting point for your lasts.</span></li>
+          </ul>
+        </div>
+        <div id="devices">
+          <div class="section-head">
+            <span class="kicker">Device requirements</span>
+            <h2>Scanning needs the TrueDepth camera</h2>
+            <div class="ruler-edge" aria-hidden="true"></div>
+          </div>
+          <ul class="device-list">
+            <li><svg class="ic-good" aria-hidden="true"><use href="#i-check-circle"/></svg><span><strong>iPhone with Face ID:</strong> iPhone XS, XS Max, XR or later, on iOS 18 or later.</span></li>
+            <li><svg class="ic-good" aria-hidden="true"><use href="#i-check-circle"/></svg><span><strong>iPad Pro with Face ID:</strong> 11-inch (all generations), 12.9-inch (3rd generation or later) and 13-inch.</span></li>
+            <li><svg class="ic-warn" aria-hidden="true"><use href="#i-warn"/></svg><span><strong>Can't scan:</strong> iPhone SE and iPads with Touch ID. They can open the sample patient, records restored from a backup, and orders.</span></li>
+            <li><svg class="ic-accent" aria-hidden="true"><use href="#i-info"/></svg><span>SoleCast scans with the front TrueDepth camera, so on iPhone the screen faces the foot and voice cues guide you. On iPad Pro, a helper can hold the device and watch the screen.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Privacy -->
+  <section class="section privacy-band" id="privacy" aria-labelledby="privacy-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Privacy by design</span>
+        <h2 id="privacy-title">Patient data stays on the device</h2>
+        <p>No account. No cloud. Nothing passes through our servers.</p>
+      </div>
+      <ul class="facts">
+        <li><svg aria-hidden="true"><use href="#i-drive"/></svg><span><strong>Stored only on the device</strong><span>Records and scans live in SoleCast's private storage, encrypted by iOS Data Protection and excluded from iCloud Backup.</span></span></li>
+        <li><svg aria-hidden="true"><use href="#i-user-x"/></svg><span><strong>No account, no sign-in</strong><span>There is no SoleCast account, server or cloud sync.</span></span></li>
+        <li><svg aria-hidden="true"><use href="#i-send"/></svg><span><strong>You decide when data leaves</strong><span>An order leaves the device only when you share it: Mail, Files, AirDrop or your lab's portal.</span></span></li>
+        <li><svg aria-hidden="true"><use href="#i-lock"/></svg><span><strong>Face ID app lock</strong><span>Lock patient records with Face ID or your passcode. SoleCast always hides its content in the app switcher.</span></span></li>
+        <li><svg aria-hidden="true"><use href="#i-key"/></svg><span><strong>Encrypted backup files</strong><span>Move to a new device with a passphrase-protected <span class="mono">.solecast</span> file that you create and keep.</span></span></li>
+        <li><svg aria-hidden="true"><use href="#i-no-track"/></svg><span><strong>No tracking</strong><span>No analytics or advertising SDK. Apple handles purchases.</span></span></li>
+      </ul>
+      <p class="small muted" id="hipaa-line">We don't receive patient information, so we don't act as your business associate for data in SoleCast. Your practice chooses the channels it sends orders through. <a href="/solecast/privacy">Privacy policy</a> · <a href="/solecast/support#hipaa">Privacy &amp; HIPAA FAQ</a></p>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="section" id="pricing" aria-labelledby="pricing-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Pricing</span>
+        <h2 id="pricing-title">SoleCast Pro</h2>
+        <p>One subscription unlocks the whole app. Both plans start with a 7-day free trial.</p>
+      </div>
+      <div class="plans">
+        <article class="plan" aria-labelledby="plan-yearly">
+          <div class="plan-top">
+            <div>
+              <h3 id="plan-yearly">Yearly</h3>
+              <p class="sub">7-day free trial, then billed yearly</p>
+            </div>
+            <p class="price"><strong>$129.99</strong><span>per year</span></p>
+          </div>
+        </article>
+        <article class="plan" aria-labelledby="plan-weekly">
+          <div class="plan-top">
+            <div>
+              <h3 id="plan-weekly">Weekly</h3>
+              <p class="sub">7-day free trial, then billed weekly</p>
+            </div>
+            <p class="price"><strong>$13.99</strong><span>per week</span></p>
+          </div>
+        </article>
+      </div>
+      <div class="included">
+        <h3>Included in SoleCast Pro</h3>
+        <ul>
+          <li>Guided 3D capture with voice cues and haptics</li>
+          <li>Three built-in capture protocols</li>
+          <li>Quality score and retake reasons</li>
+          <li>Foot length, ball width, heel width and crop height</li>
+          <li>STL or OBJ, order sheet and measurements in one ZIP</li>
+          <li>Saved lab profiles and file naming</li>
+          <li>Patient records with Face ID lock</li>
+          <li>Encrypted backup and restore</li>
+        </ul>
+      </div>
+      <p class="fine legal">Prices are in US dollars and may differ in other countries. A subscription is needed to use SoleCast; the device check runs before any price is shown. The free trial is for eligible new subscribers. Payment is charged to your Apple Account when the trial ends unless you cancel at least 24 hours before, and the subscription renews automatically until cancelled. Manage or cancel anytime in Settings › your name › Subscriptions. <a href="/solecast/terms">Terms of use</a></p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">Questions clinicians ask</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>What is SoleCast?</summary>
+          <div class="answer"><p>SoleCast is a 3D foot scanner for iPhone and iPad Pro, made for podiatrists, pedorthists, orthotists, orthotic labs and custom shoemakers. It guides each scan to a built-in capture protocol, scores its quality, measures fabrication dimensions and packages CAD-ready STL or OBJ files with a one-page order sheet for any lab that accepts digital scans.</p></div>
+        </details>
+        <details>
+          <summary>Which devices can scan?</summary>
+          <div class="answer"><p>An iPhone with Face ID (iPhone XS, XS Max, XR or later) or an iPad Pro with Face ID, on iOS 18 or later. SoleCast scans with the TrueDepth camera, the one used for Face ID. iPhone SE and iPads with Touch ID can't scan. On those devices you can open the sample patient, records restored from a backup, and orders.</p></div>
+        </details>
+        <details>
+          <summary>Will my lab accept SoleCast files?</summary>
+          <div class="answer"><p>SoleCast exports binary STL or OBJ in millimetres, with a one-page order sheet (PDF) and <span class="mono">measurements.json</span>, in one ZIP per order. Any lab that accepts STL or OBJ scan files can use them. Ask your lab which format and file naming it prefers and save them in that lab's profile. Send your first three scans alongside your usual cast, or confirm them with your lab.</p></div>
+        </details>
+        <details>
+          <summary>How accurate are the scans?</summary>
+          <div class="answer"><p>Accuracy depends on the device, the protocol and your technique. Check your first scans with your lab before replacing your current casting method. We plan to compare SoleCast scans with a reference scanner across devices, protocols and operators. Until that study is published, SoleCast shows no accuracy figures.</p></div>
+        </details>
+        <details>
+          <summary>What is SoleCast intended for?</summary>
+          <div class="answer"><p>SoleCast is a measurement tool, not a diagnostic device. It captures the 3D surface shape and linear dimensions of the foot for qualified professionals who fabricate custom orthoses and footwear. It does not detect, assess, treat or recommend treatment for any condition, and it does not recommend products. Foot positioning during capture is the clinician's responsibility.</p></div>
+        </details>
+        <details>
+          <summary>Where is patient data stored? Is SoleCast HIPAA compliant?</summary>
+          <div class="answer"><p>Patient data is stored only on your device, encrypted by iOS Data Protection and excluded from iCloud Backup. There is no account, server or cloud sync, and we never receive patient information. HIPAA compliance depends on your practice's policies and safeguards, not on a single app. SoleCast supports them with on-device storage, a Face ID or passcode lock, content hidden in the app switcher and passphrase-encrypted backups. More in the <a href="/solecast/support#hipaa">Privacy &amp; HIPAA FAQ</a>.</p></div>
+        </details>
+        <details>
+          <summary>Do I need an account?</summary>
+          <div class="answer"><p>No. There is no sign-up and no sign-in. Your subscription is handled by Apple through your Apple Account.</p></div>
+        </details>
+        <details>
+          <summary>How much does SoleCast cost?</summary>
+          <div class="answer"><p>SoleCast Pro is $13.99 per week or $129.99 per year in the US, each with a 7-day free trial for eligible new subscribers. A subscription is needed to use the app. Subscriptions renew automatically until cancelled. Cancel anytime in Settings › your name › Subscriptions, at least 24 hours before the end of the trial or period.</p></div>
+        </details>
+        <details>
+          <summary>How do I move SoleCast to a new device?</summary>
+          <div class="answer"><p>Create an encrypted backup in Settings › Backup &amp; restore, and keep the <span class="mono">.solecast</span> file somewhere safe. Open the file on the new device and enter your passphrase. We can't recover a forgotten passphrase.</p></div>
+        </details>
+        <details>
+          <summary>Can a helper hold the device?</summary>
+          <div class="answer"><p>Yes. Choose “A helper” in scan setup. The helper holds the iPhone or iPad and follows the large on-screen cues while you position the foot. On iPad, SoleCast plays tones instead of haptics.</p></div>
+        </details>
+      </div>
+      <p class="small muted" id="faq-more">More answers on scanning, labs, backups and subscriptions are in <a href="/solecast/support">Support</a>.</p>
+    </div>
+  </section>
+
+  <!-- Closing -->
+  <section class="section closing" aria-labelledby="closing-title">
+    <div class="wrap">
+      <div class="closing-inner">
+        <div>
+          <h2 id="closing-title">Scan to protocol. Send to any lab.</h2>
+          <p>SoleCast: 3D Foot Scanner, for Face ID iPhone and iPad Pro.</p>
+        </div>
+        <div class="cta-row">
+          <a class="store-badge" href="https://apps.apple.com/app/id6840259685"><img src="/solecast/badge-app-store.svg" width="156" height="52" alt="Download SoleCast on the App Store"></a>
+          <a class="btn btn-secondary" href="/solecast/support">Support</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="disclaimer"><svg aria-hidden="true"><use href="#i-info"/></svg><span>A measurement tool, not a diagnostic device.</span></p>
+        <p class="footer-note">SoleCast captures foot shape and linear dimensions for qualified professionals who make custom orthoses and footwear.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="/solecast/privacy">Privacy</a></li>
+          <li><a href="/solecast/terms">Terms</a></li>
+          <li><a href="/solecast/support">Support</a></li>
+          <li><a href="mailto:support@qidient.com">support@qidient.com</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="copyright">© 2026 QIDIENT GLOBAL LTD. Apple, iPhone, iPad, Face ID and TrueDepth are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+  </div>
+</footer>
+</body>
+</html>
